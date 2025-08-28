@@ -16,6 +16,8 @@ npm run build
 
 ```
 rsync -avz _site/ sripedia@login.ibiblio.org:html/
+or
+rsync -avz _site/ebooks/gita sripedia@login.ibiblio.org:html/ebooks/
 ```
 
 ## Configuration

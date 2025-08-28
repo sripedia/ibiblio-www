@@ -12,12 +12,6 @@ templateEngineOverride: njk
 <b>Introduction</b>
 <p>
 The Bhagvad Gita english transalation by Swami Adidevananda
-<p>
-This is a simple word for word translation and was
-put together to understand the actual cadence
-and literal meaning of the verses so as to better 
-appreciate the deep philosophical meanings they
-represent and the commentaries written by others.
       </td>
       <td width="50%" valign="top" style="padding-left:15px">
         <a href="./chap01/">01</a>&nbsp;

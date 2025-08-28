@@ -24,4 +24,10 @@ module.exports = function (eleventyConfig) {
   });
   // --- END: Custom filter ---
 
+	eleventyConfig.addTransform("add-bom", function(content, outputPath) {
+	if (outputPath && outputPath.endsWith(".html")) {
+		return "\uFEFF" + content;
+	}
+	return content;
+	});
 };

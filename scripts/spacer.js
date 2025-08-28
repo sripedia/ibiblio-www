@@ -65,12 +65,16 @@ function generateHtml(data) {
         }
         verseHtml.push(verseHeader);
 
+        if (verse?.roman) { verseHtml.push(`<p><pre>${verse.roman}</pre></p>`)}
+
         // Process each line within the verse
         verse.lines.forEach(line => {
             const { sanskritLine, englishLine } = formatLine(line.words);
             verseHtml.push(`<pre style="${SANSKRIT_PRE_STYLE}">${sanskritLine}</pre>`);
             verseHtml.push(`<pre style="${ENGLISH_PRE_STYLE}">${englishLine}</pre>`);
         });
+
+        if (verse?.summary_meaning) { verseHtml.push(`<p><pre>\n---\n${verse.summary_meaning}</pre></p>`)}
 
         verseHtml.push(`</div>`);
         output.push(verseHtml.join('\n'));

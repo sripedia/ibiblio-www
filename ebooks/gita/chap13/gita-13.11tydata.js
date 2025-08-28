@@ -1,0 +1,6 @@
+const { generateHtml } = require('../../../scripts/spacer.js');
+const Data = require('./gita-13.json');
+
+module.exports = {
+  spacerContent: generateHtml(Data)
+};

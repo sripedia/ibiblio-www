@@ -1,0 +1,2393 @@
+{
+  "verses": [
+    {
+      "verseNumber": 1,
+      "roman": "arjuna uvācha\nprakṛitiṁ puruṣhaṁ chaiva kṣhetraṁ kṣhetra-jñam eva cha\netad veditum ichchhāmi jñānaṁ jñeyaṁ cha keśhava",
+      "summary_meaning": "This is not a sentence, so there is nothing to fix.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "arjunaḥ uvācha",
+              "english": "Arjun said"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "prakṛitim",
+              "english": "material nature"
+            },
+            {
+              "sanskrit": "puruṣham",
+              "english": "the enjoyer"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "eva",
+              "english": "indeed"
+            },
+            {
+              "sanskrit": "kṣhetram",
+              "english": "the field of activities"
+            },
+            {
+              "sanskrit": "kṣhetra-jñam",
+              "english": "the knower of the field"
+            },
+            {
+              "sanskrit": "eva",
+              "english": "even"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "also"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "etat",
+              "english": "this"
+            },
+            {
+              "sanskrit": "veditum",
+              "english": "to know"
+            },
+            {
+              "sanskrit": "ichchhāmi",
+              "english": "I wish"
+            },
+            {
+              "sanskrit": "jñānam",
+              "english": "knowledge"
+            },
+            {
+              "sanskrit": "jñeyam",
+              "english": "the goal of knowledge"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "keśhava",
+              "english": "Krishna, the killer of the demon named Keshi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "roman": "śhrī-bhagavān uvācha\nidaṁ śharīraṁ kaunteya kṣhetram ity abhidhīyate\netad yo vetti taṁ prāhuḥ kṣhetra-jña iti tad-vidaḥ",
+      "summary_meaning": "The Lord said, \"O Arjuna, this body is called the Field, Ksetra. Those who know the self call the one who knows it the Field-knower, Ksetrajna.\"",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "śhrī-bhagavān uvācha",
+              "english": "the Supreme Divine Lord said"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "idam",
+              "english": "this"
+            },
+            {
+              "sanskrit": "śharīram",
+              "english": "body"
+            },
+            {
+              "sanskrit": "kaunteya",
+              "english": "Arjun, the son of Kunti"
+            },
+            {
+              "sanskrit": "kṣhetram",
+              "english": "the field of activities"
+            },
+            {
+              "sanskrit": "iti",
+              "english": "thus"
+            },
+            {
+              "sanskrit": "abhidhīyate",
+              "english": "is termed as"
+            },
+            {
+              "sanskrit": "etat",
+              "english": "this"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "yaḥ",
+              "english": "one who"
+            },
+            {
+              "sanskrit": "vetti",
+              "english": "knows"
+            },
+            {
+              "sanskrit": "tam",
+              "english": "that person"
+            },
+            {
+              "sanskrit": "prāhuḥ",
+              "english": "is called"
+            },
+            {
+              "sanskrit": "kṣhetra-jñaḥ",
+              "english": "the knower of the field"
+            },
+            {
+              "sanskrit": "iti",
+              "english": "thus"
+            },
+            {
+              "sanskrit": "tat-vidaḥ",
+              "english": "those who discern the truth"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "roman": "kṣhetra-jñaṁ chāpi māṁ viddhi sarva-kṣhetreṣhu bhārata\nkṣhetra-kṣhetrajñayor jñānaṁ yat taj jñānaṁ mataṁ mama",
+      "summary_meaning": "And know Me also as the Knower of all Fields, O Arjuna. In My view, the knowledge of the Field and its Knower is the true knowledge.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "kṣhetra-jñam",
+              "english": "the knower of the field"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "also"
+            },
+            {
+              "sanskrit": "api",
+              "english": "only"
+            },
+            {
+              "sanskrit": "mām",
+              "english": "me"
+            },
+            {
+              "sanskrit": "viddhi",
+              "english": "know"
+            },
+            {
+              "sanskrit": "sarva",
+              "english": "all"
+            },
+            {
+              "sanskrit": "kṣhetreṣhu",
+              "english": "in individual fields of activities"
+            },
+            {
+              "sanskrit": "bhārata",
+              "english": "scion of Bharat"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "kṣhetra",
+              "english": "the field of activities"
+            },
+            {
+              "sanskrit": "kṣhetra-jñayoḥ",
+              "english": "of the knower of the field"
+            },
+            {
+              "sanskrit": "jñānam",
+              "english": "understanding of"
+            },
+            {
+              "sanskrit": "yat",
+              "english": "which"
+            },
+            {
+              "sanskrit": "tat",
+              "english": "that"
+            },
+            {
+              "sanskrit": "jñānam",
+              "english": "knowledge"
+            },
+            {
+              "sanskrit": "matam",
+              "english": "opinion"
+            },
+            {
+              "sanskrit": "mama",
+              "english": "my"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "roman": "tat kṣhetraṁ yach cha yādṛik cha yad-vikāri yataśh cha yat\nsa cha yo yat-prabhāvaśh cha tat samāsena me śhṛiṇu",
+      "summary_meaning": "Listen briefly from Me what the Field is, what it is like, what its modifications are, what purpose it serves, and what it is; as well as who the Self is and what its powers are.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "tat",
+              "english": "that"
+            },
+            {
+              "sanskrit": "kṣhetram",
+              "english": "field of activities"
+            },
+            {
+              "sanskrit": "yat",
+              "english": "what"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "yādṛik",
+              "english": "its nature"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "yat-vikāri",
+              "english": "how change takes place in it"
+            },
+            {
+              "sanskrit": "yataḥ",
+              "english": "from what"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "also"
+            },
+            {
+              "sanskrit": "yat",
+              "english": "what"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "saḥ",
+              "english": "he"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "also"
+            },
+            {
+              "sanskrit": "yaḥ",
+              "english": "who"
+            },
+            {
+              "sanskrit": "yat-prabhāvaḥ",
+              "english": "what his powers are"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "tat",
+              "english": "that"
+            },
+            {
+              "sanskrit": "samāsena",
+              "english": "in summary"
+            },
+            {
+              "sanskrit": "me",
+              "english": "from me"
+            },
+            {
+              "sanskrit": "śhṛiṇu",
+              "english": "listen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "roman": "ṛiṣhibhir bahudhā gītaṁ chhandobhir vividhaiḥ pṛithak\nbrahma-sūtra-padaiśh chaiva hetumadbhir viniśhchitaiḥ",
+      "summary_meaning": "It has been sung by seers in various ways, in various distinctive hymns, and also in the well-reasoned and conclusive words of the Brahma-sutras.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "ṛiṣhibhiḥ",
+              "english": "by great sages"
+            },
+            {
+              "sanskrit": "bahudhā",
+              "english": "in manifold ways"
+            },
+            {
+              "sanskrit": "gītam",
+              "english": "sung"
+            },
+            {
+              "sanskrit": "chhandobhiḥ",
+              "english": "in Vedic hymns"
+            },
+            {
+              "sanskrit": "vividhaiḥ",
+              "english": "various"
+            },
+            {
+              "sanskrit": "pṛithak",
+              "english": "variously"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "brahma-sūtra",
+              "english": "the Brahma Sūtra"
+            },
+            {
+              "sanskrit": "padaiḥ",
+              "english": "by the hymns"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "eva",
+              "english": "especially"
+            },
+            {
+              "sanskrit": "hetu-madbhiḥ",
+              "english": "with logic"
+            },
+            {
+              "sanskrit": "viniśhchitaiḥ",
+              "english": "conclusive evidence"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 6,
+      "roman": "mahā-bhūtāny ahankāro buddhir avyaktam eva cha\nindriyāṇi daśhaikaṁ cha pañcha chendriya-gocharāḥ",
+      "summary_meaning": "The great elements, the Ahankara, the Buddhi, the Avyakta, the ten senses, and the one, in addition, the five objects of the senses;",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "mahā-bhūtāni",
+              "english": "the (five) great elements"
+            },
+            {
+              "sanskrit": "ahankāraḥ",
+              "english": "the ego"
+            },
+            {
+              "sanskrit": "buddhiḥ",
+              "english": "the intellect"
+            },
+            {
+              "sanskrit": "avyaktam",
+              "english": "the unmanifested primordial matter"
+            },
+            {
+              "sanskrit": "eva",
+              "english": "indeed"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "indriyāṇi",
+              "english": "the senses"
+            },
+            {
+              "sanskrit": "daśha-ekam",
+              "english": "eleven"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "pañcha",
+              "english": "five"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "indriya-go-charāḥ",
+              "english": "the (five) objects of the senses"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 7,
+      "roman": "ichchhā dveṣhaḥ sukhaṁ duḥkhaṁ saṅghātaśh chetanā dhṛitiḥ\netat kṣhetraṁ samāsena sa-vikāram udāhṛitam",
+      "summary_meaning": "Desire, hatred, pleasure, and pain, and the combination that constitutes the basis of consciousness—or the individual self—have been briefly described here, along with their modifications.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "ichchhā",
+              "english": "desire"
+            },
+            {
+              "sanskrit": "dveṣhaḥ",
+              "english": "aversion"
+            },
+            {
+              "sanskrit": "sukham",
+              "english": "happiness"
+            },
+            {
+              "sanskrit": "duḥkham",
+              "english": "misery"
+            },
+            {
+              "sanskrit": "saṅghātaḥ",
+              "english": "the aggregate"
+            },
+            {
+              "sanskrit": "chetanā",
+              "english": "the consciousness"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "dhṛitiḥ",
+              "english": "the will"
+            },
+            {
+              "sanskrit": "etat",
+              "english": "all these"
+            },
+            {
+              "sanskrit": "kṣhetram",
+              "english": "the field of activities"
+            },
+            {
+              "sanskrit": "samāsena",
+              "english": "comprise of"
+            },
+            {
+              "sanskrit": "sa-vikāram",
+              "english": "with modifications"
+            },
+            {
+              "sanskrit": "udāhṛitam",
+              "english": "are said"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 8,
+      "roman": "amānitvam adambhitvam ahinsā kṣhāntir ārjavam\nāchāryopāsanaṁ śhauchaṁ sthairyam ātma-vinigrahaḥ",
+      "summary_meaning": "Modesty, absence of ostentation, non-injury, patience, sincerity, service to the preceptor, purity, firmness, and self-restraint;",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "amānitvam",
+              "english": "humbleness"
+            },
+            {
+              "sanskrit": "adambhitvam",
+              "english": "freedom from hypocrisy"
+            },
+            {
+              "sanskrit": "ahinsā",
+              "english": "non-violence"
+            },
+            {
+              "sanskrit": "kṣhāntiḥ",
+              "english": "forgiveness"
+            },
+            {
+              "sanskrit": "ārjavam",
+              "english": "simplicity"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "āchārya-upāsanam",
+              "english": "service of the Guru"
+            },
+            {
+              "sanskrit": "śhaucham",
+              "english": "cleanliness of body and mind"
+            },
+            {
+              "sanskrit": "sthairyam",
+              "english": "steadfastness"
+            },
+            {
+              "sanskrit": "ātma-vinigrahaḥ",
+              "english": "self-control"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 9,
+      "roman": "indriyārtheṣhu vairāgyam anahankāra eva cha\njanma-mṛityu-jarā-vyādhi-duḥkha-doṣhānudarśhanam",
+      "summary_meaning": "Absence of desire for sense-objects, and also absence of egotism, the recognition of evil in birth, death, old age, disease, and sorrow;",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "indriya-artheṣhu",
+              "english": "toward objects of the senses"
+            },
+            {
+              "sanskrit": "vairāgyam",
+              "english": "dispassion"
+            },
+            {
+              "sanskrit": "anahankāraḥ",
+              "english": "absence of egotism"
+            },
+            {
+              "sanskrit": "eva cha",
+              "english": "and also"
+            },
+            {
+              "sanskrit": "janma",
+              "english": "of birth"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "mṛityu",
+              "english": "death"
+            },
+            {
+              "sanskrit": "jarā",
+              "english": "old age"
+            },
+            {
+              "sanskrit": "vyādhi",
+              "english": "disease"
+            },
+            {
+              "sanskrit": "duḥkha",
+              "english": "evils"
+            },
+            {
+              "sanskrit": "doṣha",
+              "english": "faults"
+            },
+            {
+              "sanskrit": "anudarśhanam",
+              "english": "perception"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 10,
+      "roman": "asaktir anabhiṣhvaṅgaḥ putra-dāra-gṛihādiṣhu\nnityaṁ cha sama-chittatvam iṣhṭāniṣhṭopapattiṣhu",
+      "summary_meaning": "Non-attachment, absence of clinging to son, wife, home, and the like, and constant even-mindedness in regard to all desirable and undesirable events;",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "asaktiḥ",
+              "english": "non-attachment"
+            },
+            {
+              "sanskrit": "anabhiṣhvaṅgaḥ",
+              "english": "absence of craving"
+            },
+            {
+              "sanskrit": "putra",
+              "english": "children"
+            },
+            {
+              "sanskrit": "dāra",
+              "english": "spouse"
+            },
+            {
+              "sanskrit": "gṛiha-ādiṣhu",
+              "english": "home, etc"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "nityam",
+              "english": "constant"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "sama-chittatvam",
+              "english": "even-mindedness"
+            },
+            {
+              "sanskrit": "iṣhṭa",
+              "english": "the desirable"
+            },
+            {
+              "sanskrit": "aniṣhṭa",
+              "english": "undesirable"
+            },
+            {
+              "sanskrit": "upapattiṣhu",
+              "english": "having obtained"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 11,
+      "roman": "mayi chānanya-yogena bhaktir avyabhichāriṇī\nvivikta-deśha-sevitvam aratir jana-sansadi",
+      "summary_meaning": "Constantly devote yourself to Me alone, resort to solitary places, and dislike crowds.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "mayi",
+              "english": "toward me"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "also"
+            },
+            {
+              "sanskrit": "ananya-yogena",
+              "english": "exclusively united"
+            },
+            {
+              "sanskrit": "bhaktiḥ",
+              "english": "devotion"
+            },
+            {
+              "sanskrit": "avyabhichāriṇī",
+              "english": "constant"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "vivikta",
+              "english": "solitary"
+            },
+            {
+              "sanskrit": "deśha",
+              "english": "places"
+            },
+            {
+              "sanskrit": "sevitvam",
+              "english": "inclination for"
+            },
+            {
+              "sanskrit": "aratiḥ",
+              "english": "aversion"
+            },
+            {
+              "sanskrit": "jana-sansadi",
+              "english": "for mundane society"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 12,
+      "roman": "adhyātma-jñāna-nityatvaṁ tattva-jñānārtha-darśhanam\netaj jñānam iti proktam ajñānaṁ yad ato ’nyathā",
+      "summary_meaning": "Constant contemplation on the knowledge pertaining to the self, reflection for the attainment of knowledge of the truth—this is declared to be knowledge, and what is contrary to it is ignorance.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "adhyātma",
+              "english": "spiritual"
+            },
+            {
+              "sanskrit": "jñāna",
+              "english": "knowledge"
+            },
+            {
+              "sanskrit": "nityatvam",
+              "english": "constancy"
+            },
+            {
+              "sanskrit": "tattva-jñāna",
+              "english": "knowledge of spiritual principles"
+            },
+            {
+              "sanskrit": "artha",
+              "english": "for"
+            },
+            {
+              "sanskrit": "darśhanam",
+              "english": "philosophy"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "etat",
+              "english": "all this"
+            },
+            {
+              "sanskrit": "jñānam",
+              "english": "knowledge"
+            },
+            {
+              "sanskrit": "iti",
+              "english": "thus"
+            },
+            {
+              "sanskrit": "proktam",
+              "english": "declared"
+            },
+            {
+              "sanskrit": "ajñānam",
+              "english": "ignorance"
+            },
+            {
+              "sanskrit": "yat",
+              "english": "what"
+            },
+            {
+              "sanskrit": "ataḥ",
+              "english": "to this"
+            },
+            {
+              "sanskrit": "anyathā",
+              "english": "contrary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 13,
+      "roman": "jñeyaṁ yat tat pravakṣhyāmi yaj jñātvāmṛitam aśhnute\nanādi mat-paraṁ brahma na sat tan nāsad uchyate",
+      "summary_meaning": "I shall declare that which is to be known, knowing which one attains the immortal Self. It is beginningless Brahman, having Me as the Highest (Anadi Matparam); it is said to be neither being nor non-being.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "jñeyam",
+              "english": "ought to be known"
+            },
+            {
+              "sanskrit": "yat",
+              "english": "which"
+            },
+            {
+              "sanskrit": "tat",
+              "english": "that"
+            },
+            {
+              "sanskrit": "pravakṣhyāmi",
+              "english": "I shall now reveal"
+            },
+            {
+              "sanskrit": "yat",
+              "english": "which"
+            },
+            {
+              "sanskrit": "jñātvā",
+              "english": "knowing"
+            },
+            {
+              "sanskrit": "amṛitam",
+              "english": "immortality"
+            },
+            {
+              "sanskrit": "aśhnute",
+              "english": "one achieves"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "anādi",
+              "english": "beginningless"
+            },
+            {
+              "sanskrit": "mat-param",
+              "english": "subordinate to me"
+            },
+            {
+              "sanskrit": "brahma",
+              "english": "Brahman"
+            },
+            {
+              "sanskrit": "na",
+              "english": "not"
+            },
+            {
+              "sanskrit": "sat",
+              "english": "existent"
+            },
+            {
+              "sanskrit": "tat",
+              "english": "that"
+            },
+            {
+              "sanskrit": "na",
+              "english": "not"
+            },
+            {
+              "sanskrit": "asat",
+              "english": "non-existent"
+            },
+            {
+              "sanskrit": "uchyate",
+              "english": "is called"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 14,
+      "roman": "sarvataḥ pāṇi-pādaṁ tat sarvato ’kṣhi-śhiro-mukham\nsarvataḥ śhrutimal loke sarvam āvṛitya tiṣhṭhati",
+      "summary_meaning": "Its hands and feet are everywhere; Its eyes, heads, and mouths are everywhere; Its ears are on all sides; and It exists, encompassing all things.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "sarvataḥ",
+              "english": "everywhere"
+            },
+            {
+              "sanskrit": "pāṇi",
+              "english": "hands"
+            },
+            {
+              "sanskrit": "pādam",
+              "english": "feet"
+            },
+            {
+              "sanskrit": "tat",
+              "english": "that"
+            },
+            {
+              "sanskrit": "sarvataḥ",
+              "english": "everywhere"
+            },
+            {
+              "sanskrit": "akṣhi",
+              "english": "eyes"
+            },
+            {
+              "sanskrit": "śhiraḥ",
+              "english": "heads"
+            },
+            {
+              "sanskrit": "mukham",
+              "english": "faces"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "sarvataḥ",
+              "english": "everywhere"
+            },
+            {
+              "sanskrit": "śhruti-mat",
+              "english": "having ears"
+            },
+            {
+              "sanskrit": "loke",
+              "english": "in the universe"
+            },
+            {
+              "sanskrit": "sarvam",
+              "english": "everything"
+            },
+            {
+              "sanskrit": "āvṛitya",
+              "english": "pervades"
+            },
+            {
+              "sanskrit": "tiṣhṭhati",
+              "english": "exists"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 15,
+      "roman": "sarvendriya-guṇābhāsaṁ sarvendriya-vivarjitam\nasaktaṁ sarva-bhṛich chaiva nirguṇaṁ guṇa-bhoktṛi cha",
+      "summary_meaning": "Shining by the functions of the senses, yet devoid of the senses, detached yet supporting all, devoid of the Gunas yet experiencing the Gunas;",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "sarva",
+              "english": "all"
+            },
+            {
+              "sanskrit": "indriya",
+              "english": "senses"
+            },
+            {
+              "sanskrit": "guṇa",
+              "english": "sense-objects"
+            },
+            {
+              "sanskrit": "ābhāsam",
+              "english": "the perciever"
+            },
+            {
+              "sanskrit": "sarva",
+              "english": "all"
+            },
+            {
+              "sanskrit": "indriya",
+              "english": "senses"
+            },
+            {
+              "sanskrit": "vivarjitam",
+              "english": "devoid of"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "asaktam",
+              "english": "unattached"
+            },
+            {
+              "sanskrit": "sarva-bhṛit",
+              "english": "the sustainer of all"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "yet"
+            },
+            {
+              "sanskrit": "eva",
+              "english": "indeed"
+            },
+            {
+              "sanskrit": "nirguṇam",
+              "english": "beyond the three modes of material nature"
+            },
+            {
+              "sanskrit": "guṇa-bhoktṛi",
+              "english": "the enjoyer of the three modes of material nature"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "although"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 16,
+      "roman": "bahir antaśh cha bhūtānām acharaṁ charam eva cha\nsūkṣhmatvāt tad avijñeyaṁ dūra-sthaṁ chāntike cha tat",
+      "summary_meaning": "It is within and without all beings; It is unmoving yet moving; It is so subtle that none can comprehend it; It is far away yet very near.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "bahiḥ",
+              "english": "outside"
+            },
+            {
+              "sanskrit": "antaḥ",
+              "english": "inside"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "bhūtānām",
+              "english": "all living beings"
+            },
+            {
+              "sanskrit": "acharam",
+              "english": "not moving"
+            },
+            {
+              "sanskrit": "charam",
+              "english": "moving"
+            },
+            {
+              "sanskrit": "eva",
+              "english": "indeed"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "sūkṣhmatvāt",
+              "english": "due to subtlety"
+            },
+            {
+              "sanskrit": "tat",
+              "english": "he"
+            },
+            {
+              "sanskrit": "avijñeyam",
+              "english": "incomprehensible"
+            },
+            {
+              "sanskrit": "dūra-stham",
+              "english": "very far away"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "antike",
+              "english": "very near"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "also"
+            },
+            {
+              "sanskrit": "tat",
+              "english": "he"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 17,
+      "roman": "avibhaktaṁ cha bhūteṣhu vibhaktam iva cha sthitam\nbhūta-bhartṛi cha taj jñeyaṁ grasiṣhṇu prabhaviṣhṇu cha",
+      "summary_meaning": "Undivided yet appearing as if divided among beings, this Self is to be known as the supporter of the elements. It devours them and causes their generation.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "avibhaktam",
+              "english": "indivisible"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "although"
+            },
+            {
+              "sanskrit": "bhūteṣhu",
+              "english": "amongst living beings"
+            },
+            {
+              "sanskrit": "vibhaktam",
+              "english": "divided"
+            },
+            {
+              "sanskrit": "iva",
+              "english": "apparently"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "yet"
+            },
+            {
+              "sanskrit": "sthitam",
+              "english": "situated"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "bhūta-bhartṛi",
+              "english": "the sustainer of all beings"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "also"
+            },
+            {
+              "sanskrit": "tat",
+              "english": "that"
+            },
+            {
+              "sanskrit": "jñeyam",
+              "english": "to be known"
+            },
+            {
+              "sanskrit": "grasiṣhṇu",
+              "english": "the annihilator"
+            },
+            {
+              "sanskrit": "prabhaviṣhṇu",
+              "english": "the creator"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 18,
+      "roman": "jyotiṣhām api taj jyotis tamasaḥ param uchyate\njñānaṁ jñeyaṁ jñāna-gamyaṁ hṛidi sarvasya viṣhṭhitam",
+      "summary_meaning": "The light of all lights is said to be beyond Tamas (darkness); it is known to be knowledge, to be attained through knowledge, and to be present in the hearts of all.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "jyotiṣhām",
+              "english": "in all luminarie"
+            },
+            {
+              "sanskrit": "api",
+              "english": "and"
+            },
+            {
+              "sanskrit": "tat",
+              "english": "that"
+            },
+            {
+              "sanskrit": "jyotiḥ",
+              "english": "the source of light"
+            },
+            {
+              "sanskrit": "tamasaḥ",
+              "english": "the darkness"
+            },
+            {
+              "sanskrit": "param",
+              "english": "beyond"
+            },
+            {
+              "sanskrit": "uchyate",
+              "english": "is said (to be)"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "jñānam",
+              "english": "knowledge"
+            },
+            {
+              "sanskrit": "jñeyam",
+              "english": "the object of knowledge"
+            },
+            {
+              "sanskrit": "jñāna-gamyam",
+              "english": "the goal of knowledge"
+            },
+            {
+              "sanskrit": "hṛidi",
+              "english": "within the heart"
+            },
+            {
+              "sanskrit": "sarvasya",
+              "english": "of all living beings"
+            },
+            {
+              "sanskrit": "viṣhṭhitam",
+              "english": "dwells"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 19,
+      "roman": "iti kṣhetraṁ tathā jñānaṁ jñeyaṁ choktaṁ samāsataḥ\nmad-bhakta etad vijñāya mad-bhāvāyopapadyate",
+      "summary_meaning": "Thus, the Ksetra, knowledge, and the object of knowledge have been briefly set forth. On knowing this, My devotee becomes fit to attain My state.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "iti",
+              "english": "thus"
+            },
+            {
+              "sanskrit": "kṣhetram",
+              "english": "the nature of the field"
+            },
+            {
+              "sanskrit": "tathā",
+              "english": "and"
+            },
+            {
+              "sanskrit": "jñānam",
+              "english": "the meaning of knowledge"
+            },
+            {
+              "sanskrit": "jñeyam",
+              "english": "the object of knowledge"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "uktam",
+              "english": "revealed"
+            },
+            {
+              "sanskrit": "samāsataḥ",
+              "english": "in summary"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "mat-bhaktaḥ",
+              "english": "my devotee"
+            },
+            {
+              "sanskrit": "etat",
+              "english": "this"
+            },
+            {
+              "sanskrit": "vijñāya",
+              "english": "having understood"
+            },
+            {
+              "sanskrit": "mat-bhāvāya",
+              "english": "my divine nature"
+            },
+            {
+              "sanskrit": "upapadyate",
+              "english": "attain"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 20,
+      "roman": "prakṛitiṁ puruṣhaṁ chaiva viddhy anādī ubhāv api\nvikārānśh cha guṇānśh chaiva viddhi prakṛiti-sambhavān",
+      "summary_meaning": "Know that both Prakṛti and the Self (Puruṣa) are without beginning; know that all modifications and the attributes are born from Prakṛti.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "prakṛitim",
+              "english": "material nature"
+            },
+            {
+              "sanskrit": "puruṣham",
+              "english": "the individual souls"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "eva",
+              "english": "indeed"
+            },
+            {
+              "sanskrit": "viddhi",
+              "english": "know"
+            },
+            {
+              "sanskrit": "anādī",
+              "english": "beginningless"
+            },
+            {
+              "sanskrit": "ubhau",
+              "english": "both"
+            },
+            {
+              "sanskrit": "api",
+              "english": "and"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "vikārān",
+              "english": "transformations (of the body)"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "also"
+            },
+            {
+              "sanskrit": "guṇān",
+              "english": "the three modes of nature"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "eva",
+              "english": "indeed"
+            },
+            {
+              "sanskrit": "viddhi",
+              "english": "know"
+            },
+            {
+              "sanskrit": "prakṛiti",
+              "english": "material energy"
+            },
+            {
+              "sanskrit": "sambhavān",
+              "english": "produced by"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 21,
+      "roman": "kārya-kāraṇa-kartṛitve hetuḥ prakṛitir uchyate\npuruṣhaḥ sukha-duḥkhānāṁ bhoktṛitve hetur uchyate",
+      "summary_meaning": "The Prakṛti is said to be the cause of agency to the body (Kārya) and sense-organs (Karaṇa); the Self is said to be the cause of experiencing pleasure and pain.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "kārya",
+              "english": "effect"
+            },
+            {
+              "sanskrit": "kāraṇa",
+              "english": "cause"
+            },
+            {
+              "sanskrit": "kartṛitve",
+              "english": "in the matter of creation"
+            },
+            {
+              "sanskrit": "hetuḥ",
+              "english": "the medium"
+            },
+            {
+              "sanskrit": "prakṛitiḥ",
+              "english": "the material energy"
+            },
+            {
+              "sanskrit": "uchyate",
+              "english": "is said to be"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "puruṣhaḥ",
+              "english": "the individual soul"
+            },
+            {
+              "sanskrit": "sukha-duḥkhānām",
+              "english": "of happiness and distress"
+            },
+            {
+              "sanskrit": "bhoktṛitve",
+              "english": "in experiencing"
+            },
+            {
+              "sanskrit": "hetuḥ",
+              "english": "is responsible"
+            },
+            {
+              "sanskrit": "uchyate",
+              "english": "is said to be"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 22,
+      "roman": "puruṣhaḥ prakṛiti-stho hi bhuṅkte prakṛiti-jān guṇān\nkāraṇaṁ guṇa-saṅgo ’sya sad-asad-yoni-janmasu",
+      "summary_meaning": "(a) Indeed, the self seated in Prakrti experiences the Gunas born of Prakrti.\n(b) Its attachment to these Gunas is the cause of birth in good and evil wombs.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "puruṣhaḥ",
+              "english": "the individual soul"
+            },
+            {
+              "sanskrit": "prakṛiti-sthaḥ",
+              "english": "seated in the material energy"
+            },
+            {
+              "sanskrit": "hi",
+              "english": "indeed"
+            },
+            {
+              "sanskrit": "bhuṅkte",
+              "english": "desires to enjoy"
+            },
+            {
+              "sanskrit": "prakṛiti-jān",
+              "english": "produced by the material energy"
+            },
+            {
+              "sanskrit": "guṇān",
+              "english": "the three modes of nature"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "kāraṇam",
+              "english": "the cause"
+            },
+            {
+              "sanskrit": "guṇa-saṅgaḥ",
+              "english": "the attachment (to three guṇas)"
+            },
+            {
+              "sanskrit": "asya",
+              "english": "of its"
+            },
+            {
+              "sanskrit": "sat-asat-yoni",
+              "english": "in superior and inferior wombs"
+            },
+            {
+              "sanskrit": "janmasu",
+              "english": "of birth"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 23,
+      "roman": "upadraṣhṭānumantā cha bhartā bhoktā maheśhvaraḥ\nparamātmeti chāpy ukto dehe ’smin puruṣhaḥ paraḥ",
+      "summary_meaning": "The self in the body is called the spectator, approver, supporter, experiencer, great lord, and supreme self.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "upadraṣhṭā",
+              "english": "the witness"
+            },
+            {
+              "sanskrit": "anumantā",
+              "english": "the permitter"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "bhartā",
+              "english": "the supporter"
+            },
+            {
+              "sanskrit": "bhoktā",
+              "english": "the transcendental enjoyer"
+            },
+            {
+              "sanskrit": "mahā-īśhvaraḥ",
+              "english": "the ultimate controller"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "parama-ātmā",
+              "english": "Superme Soul"
+            },
+            {
+              "sanskrit": "iti",
+              "english": "that"
+            },
+            {
+              "sanskrit": "cha api",
+              "english": "and also"
+            },
+            {
+              "sanskrit": "uktaḥ",
+              "english": "is said"
+            },
+            {
+              "sanskrit": "dehe",
+              "english": "within the body"
+            },
+            {
+              "sanskrit": "asmin",
+              "english": "this"
+            },
+            {
+              "sanskrit": "puruṣhaḥ paraḥ",
+              "english": "the Supreme Lord"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 24,
+      "roman": "ya evaṁ vetti puruṣhaṁ prakṛitiṁ cha guṇaiḥ saha\nsarvathā vartamāno ’pi na sa bhūyo ’bhijāyate",
+      "summary_meaning": "He who understands the Self and Prakriti, along with the Gunas, will not be born again, no matter what state he may be in.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "yaḥ",
+              "english": "who"
+            },
+            {
+              "sanskrit": "evam",
+              "english": "thus"
+            },
+            {
+              "sanskrit": "vetti",
+              "english": "understand"
+            },
+            {
+              "sanskrit": "puruṣham",
+              "english": "Puruṣh"
+            },
+            {
+              "sanskrit": "prakṛitim",
+              "english": "the material nature"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "guṇaiḥ",
+              "english": "the three modes of nature"
+            },
+            {
+              "sanskrit": "saha",
+              "english": "with"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "sarvathā",
+              "english": "in every way"
+            },
+            {
+              "sanskrit": "vartamānaḥ",
+              "english": "situated"
+            },
+            {
+              "sanskrit": "api",
+              "english": "although"
+            },
+            {
+              "sanskrit": "na",
+              "english": "not"
+            },
+            {
+              "sanskrit": "saḥ",
+              "english": "they"
+            },
+            {
+              "sanskrit": "bhūyaḥ",
+              "english": "again"
+            },
+            {
+              "sanskrit": "abhijāyate",
+              "english": "take birth"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 25,
+      "roman": "dhyānenātmani paśhyanti kechid ātmānam ātmanā\nanye sānkhyena yogena karma-yogena chāpare",
+      "summary_meaning": "Some perceive the Self within the self (body) through meditation of the mind, others through Sankhya Yoga, and still others through Karma Yoga.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "dhyānena",
+              "english": "through meditation"
+            },
+            {
+              "sanskrit": "ātmani",
+              "english": "within one’s heart"
+            },
+            {
+              "sanskrit": "paśhyanti",
+              "english": "percieve"
+            },
+            {
+              "sanskrit": "kechit",
+              "english": "some"
+            },
+            {
+              "sanskrit": "ātmānam",
+              "english": "the Supreme soul"
+            },
+            {
+              "sanskrit": "ātmanā",
+              "english": "by the mind"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "anye",
+              "english": "others"
+            },
+            {
+              "sanskrit": "sānkhyena",
+              "english": "through cultivation of knowledge"
+            },
+            {
+              "sanskrit": "yogena",
+              "english": "the yog system"
+            },
+            {
+              "sanskrit": "karma-yogena",
+              "english": "union with God with through path of action"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "apare",
+              "english": "others"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 26,
+      "roman": "anye tv evam ajānantaḥ śhrutvānyebhya upāsate\nte ’pi chātitaranty eva mṛityuṁ śhruti-parāyaṇāḥ",
+      "summary_meaning": "But some, who do not know this, having heard from others, worship accordingly—these too, devoted to what they hear, pass beyond death.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "anye",
+              "english": "others"
+            },
+            {
+              "sanskrit": "tu",
+              "english": "still"
+            },
+            {
+              "sanskrit": "evam",
+              "english": "thus"
+            },
+            {
+              "sanskrit": "ajānantaḥ",
+              "english": "those who are unaware (of spiritual paths)"
+            },
+            {
+              "sanskrit": "śhrutvā",
+              "english": "by hearing"
+            },
+            {
+              "sanskrit": "anyebhyaḥ",
+              "english": "from others"
+            },
+            {
+              "sanskrit": "upāsate",
+              "english": "begin to worship"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "te",
+              "english": "they"
+            },
+            {
+              "sanskrit": "api",
+              "english": "also"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "atitaranti",
+              "english": "cross over"
+            },
+            {
+              "sanskrit": "eva",
+              "english": "even"
+            },
+            {
+              "sanskrit": "mṛityum",
+              "english": "death"
+            },
+            {
+              "sanskrit": "śhruti-parāyaṇāḥ",
+              "english": "devotion to hearing (from saints)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 27,
+      "roman": "yāvat sañjāyate kiñchit sattvaṁ sthāvara-jaṅgamam\nkṣhetra-kṣhetrajña-sanyogāt tad viddhi bharatarṣhabha",
+      "summary_meaning": "Whatever being is born, whether it be moving or stationary, know, O Arjuna, that it is through the combination of the Ksetra (body) and Ksetrajna (knower of the Field).",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "yāvat",
+              "english": "whatever"
+            },
+            {
+              "sanskrit": "sañjāyate",
+              "english": "manifesting"
+            },
+            {
+              "sanskrit": "kiñchit",
+              "english": "anything"
+            },
+            {
+              "sanskrit": "sattvam",
+              "english": "being"
+            },
+            {
+              "sanskrit": "sthāvara",
+              "english": "unmoving"
+            },
+            {
+              "sanskrit": "jaṅgamam",
+              "english": "moving"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "kṣhetra",
+              "english": "field of activities"
+            },
+            {
+              "sanskrit": "kṣhetra-jña",
+              "english": "knower of the field"
+            },
+            {
+              "sanskrit": "sanyogāt",
+              "english": "combination of"
+            },
+            {
+              "sanskrit": "tat",
+              "english": "that"
+            },
+            {
+              "sanskrit": "viddhi",
+              "english": "know"
+            },
+            {
+              "sanskrit": "bharata-ṛiṣhabha",
+              "english": "best of the Bharatas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 28,
+      "roman": "samaṁ sarveṣhu bhūteṣhu tiṣhṭhantaṁ parameśhvaram\nvinaśhyatsv avinaśhyantaṁ yaḥ paśhyati sa paśhyati",
+      "summary_meaning": "Who sees the supreme ruler dwelling alike in all bodies and never perishing, even when they perish, he indeed sees.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "samam",
+              "english": "equally"
+            },
+            {
+              "sanskrit": "sarveṣhu",
+              "english": "in all"
+            },
+            {
+              "sanskrit": "bhūteṣhu",
+              "english": "beings"
+            },
+            {
+              "sanskrit": "tiṣhṭhan-tam",
+              "english": "accompanying"
+            },
+            {
+              "sanskrit": "parama-īśhvaram",
+              "english": "Supreme Soul"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "vinaśhyatsu",
+              "english": "amongst the perishable"
+            },
+            {
+              "sanskrit": "avinaśhyantam",
+              "english": "the imperishable"
+            },
+            {
+              "sanskrit": "yaḥ",
+              "english": "who"
+            },
+            {
+              "sanskrit": "paśhyati",
+              "english": "see"
+            },
+            {
+              "sanskrit": "saḥ",
+              "english": "they"
+            },
+            {
+              "sanskrit": "paśhyati",
+              "english": "perceive"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 29,
+      "roman": "samaṁ paśhyan hi sarvatra samavasthitam īśhvaram\nna hinasty ātmanātmānaṁ tato yāti parāṁ gatim",
+      "summary_meaning": "For, seeing the ruler abiding alike in every place, he does not injure himself with his own mind and therefore reaches the highest goal.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "samam",
+              "english": "equally"
+            },
+            {
+              "sanskrit": "paśhyan",
+              "english": "see"
+            },
+            {
+              "sanskrit": "hi",
+              "english": "indeed"
+            },
+            {
+              "sanskrit": "sarvatra",
+              "english": "everywhere"
+            },
+            {
+              "sanskrit": "samavasthitam",
+              "english": "equally present"
+            },
+            {
+              "sanskrit": "īśhvaram",
+              "english": "God as the Supreme soul"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "na",
+              "english": "do not"
+            },
+            {
+              "sanskrit": "hinasti",
+              "english": "degrade"
+            },
+            {
+              "sanskrit": "ātmanā",
+              "english": "by one’s mind"
+            },
+            {
+              "sanskrit": "ātmānam",
+              "english": "the self"
+            },
+            {
+              "sanskrit": "tataḥ",
+              "english": "thereby"
+            },
+            {
+              "sanskrit": "yāti",
+              "english": "reach"
+            },
+            {
+              "sanskrit": "parām",
+              "english": "the supreme"
+            },
+            {
+              "sanskrit": "gatim",
+              "english": "destination"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 30,
+      "roman": "prakṛityaiva cha karmāṇi kriyamāṇāni sarvaśhaḥ\nyaḥ paśhyati tathātmānam akartāraṁ sa paśhyati",
+      "summary_meaning": "He who sees that all acts are done universally by Prakrti alone, and likewise that the self is not the doer, he indeed sees.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "prakṛityā",
+              "english": "by material nature"
+            },
+            {
+              "sanskrit": "eva",
+              "english": "truly"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "also"
+            },
+            {
+              "sanskrit": "karmāṇi",
+              "english": "actions"
+            },
+            {
+              "sanskrit": "kriyamāṇāni",
+              "english": "are performed"
+            },
+            {
+              "sanskrit": "sarvaśhaḥ",
+              "english": "all"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "yaḥ",
+              "english": "who"
+            },
+            {
+              "sanskrit": "paśhyati",
+              "english": "see"
+            },
+            {
+              "sanskrit": "tathā",
+              "english": "also"
+            },
+            {
+              "sanskrit": "ātmānam",
+              "english": "(embodied) soul"
+            },
+            {
+              "sanskrit": "akartāram",
+              "english": "actionless"
+            },
+            {
+              "sanskrit": "saḥ",
+              "english": "they"
+            },
+            {
+              "sanskrit": "paśhyati",
+              "english": "see"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 31,
+      "roman": "yadā bhūta-pṛithag-bhāvam eka-stham anupaśhyati\ntata eva cha vistāraṁ brahma sampadyate tadā",
+      "summary_meaning": "When he perceives the independent modes of existence of all beings centered in one, and their expansion from it alone, then he attains Brahman.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "yadā",
+              "english": "when"
+            },
+            {
+              "sanskrit": "bhūta",
+              "english": "living entities"
+            },
+            {
+              "sanskrit": "pṛithak-bhāvam",
+              "english": "diverse variety"
+            },
+            {
+              "sanskrit": "eka-stham",
+              "english": "situated in the same place"
+            },
+            {
+              "sanskrit": "anupaśhyati",
+              "english": "see"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "tataḥ",
+              "english": "thereafter"
+            },
+            {
+              "sanskrit": "eva",
+              "english": "indeed"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "vistāram",
+              "english": "born from"
+            },
+            {
+              "sanskrit": "brahma",
+              "english": "Brahman"
+            },
+            {
+              "sanskrit": "sampadyate",
+              "english": "(they) attain"
+            },
+            {
+              "sanskrit": "tadā",
+              "english": "then"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 32,
+      "roman": "anāditvān nirguṇatvāt paramātmāyam avyayaḥ\nśharīra-stho ’pi kaunteya na karoti na lipyate",
+      "summary_meaning": "This supreme Self, though dwelling in the body, is immutable, O Arjuna, being without beginning. It neither acts nor is tainted, as it is without Gunas.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "anāditvāt",
+              "english": "being without beginning"
+            },
+            {
+              "sanskrit": "nirguṇatvāt",
+              "english": "being devoid of any material qualities"
+            },
+            {
+              "sanskrit": "parama",
+              "english": "the Supreme"
+            },
+            {
+              "sanskrit": "ātmā",
+              "english": "soul"
+            },
+            {
+              "sanskrit": "ayam",
+              "english": "this"
+            },
+            {
+              "sanskrit": "avyayaḥ",
+              "english": "imperishable"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "śharīra-sthaḥ",
+              "english": "dwelling in the body"
+            },
+            {
+              "sanskrit": "api",
+              "english": "although"
+            },
+            {
+              "sanskrit": "kaunteya",
+              "english": "Arjun, the the son of Kunti"
+            },
+            {
+              "sanskrit": "na",
+              "english": "neither"
+            },
+            {
+              "sanskrit": "karoti",
+              "english": "acts"
+            },
+            {
+              "sanskrit": "na",
+              "english": "nor"
+            },
+            {
+              "sanskrit": "lipyate",
+              "english": "is tainted"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 33,
+      "roman": "yathā sarva-gataṁ saukṣhmyād ākāśhaṁ nopalipyate\nsarvatrāvasthito dehe tathātmā nopalipyate",
+      "summary_meaning": "As the all-pervading ether is not tainted due to its subtlety, even so, the self abiding in the body is not tainted everywhere.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "yathā",
+              "english": "as"
+            },
+            {
+              "sanskrit": "sarva-gatam",
+              "english": "all-pervading"
+            },
+            {
+              "sanskrit": "saukṣhmyāt",
+              "english": "due to subtlety"
+            },
+            {
+              "sanskrit": "ākāśham",
+              "english": "the space"
+            },
+            {
+              "sanskrit": "na",
+              "english": "not"
+            },
+            {
+              "sanskrit": "upalipyate",
+              "english": "is contaminated"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "sarvatra",
+              "english": "everywhere"
+            },
+            {
+              "sanskrit": "avasthitaḥ",
+              "english": "situated"
+            },
+            {
+              "sanskrit": "dehe",
+              "english": "the body"
+            },
+            {
+              "sanskrit": "tathā",
+              "english": "similarly"
+            },
+            {
+              "sanskrit": "ātmā",
+              "english": "the soul"
+            },
+            {
+              "sanskrit": "na",
+              "english": "not"
+            },
+            {
+              "sanskrit": "upalipyate",
+              "english": "is contaminated"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 34,
+      "roman": "yathā prakāśhayaty ekaḥ kṛitsnaṁ lokam imaṁ raviḥ\nkṣhetraṁ kṣhetrī tathā kṛitsnaṁ prakāśhayati bhārata",
+      "summary_meaning": "As the one sun illuminates this entire world, so does the Knower of the Field (Ksetrin, the self), O Arjuna, illuminate the entire Field (the body).",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "yathā",
+              "english": "as"
+            },
+            {
+              "sanskrit": "prakāśhayati",
+              "english": "illumines"
+            },
+            {
+              "sanskrit": "ekaḥ",
+              "english": "one"
+            },
+            {
+              "sanskrit": "kṛitsnam",
+              "english": "entire"
+            },
+            {
+              "sanskrit": "lokam",
+              "english": "solar system"
+            },
+            {
+              "sanskrit": "imam",
+              "english": "this"
+            },
+            {
+              "sanskrit": "raviḥ",
+              "english": "sun"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "kṣhetram",
+              "english": "the body"
+            },
+            {
+              "sanskrit": "kṣhetrī",
+              "english": "the soul"
+            },
+            {
+              "sanskrit": "tathā",
+              "english": "so"
+            },
+            {
+              "sanskrit": "kṛitsnam",
+              "english": "entire"
+            },
+            {
+              "sanskrit": "prakāśhayati",
+              "english": "illumine"
+            },
+            {
+              "sanskrit": "bhārata",
+              "english": "Arjun, the son of Bharat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 35,
+      "roman": "kṣhetra-kṣhetrajñayor evam antaraṁ jñāna-chakṣhuṣhā\nbhūta-prakṛiti-mokṣhaṁ cha ye vidur yānti te param",
+      "summary_meaning": "Those who thus discern, with the eye of knowledge, the difference between the body or the Field (Ksetra) and the knower of the body or Field-knower (Ksetrajna), and the means of deliverance from the manifested Prakrti, they attain the Supreme.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "kṣhetra",
+              "english": "the body"
+            },
+            {
+              "sanskrit": "kṣhetra-jñayoḥ",
+              "english": "of the knower of the body"
+            },
+            {
+              "sanskrit": "evam",
+              "english": "thus"
+            },
+            {
+              "sanskrit": "antaram",
+              "english": "the difference"
+            },
+            {
+              "sanskrit": "jñāna-chakṣhuṣhā",
+              "english": "with the eyes of knowledge"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "bhūta",
+              "english": "the living entity"
+            },
+            {
+              "sanskrit": "prakṛiti-mokṣham",
+              "english": "release from material nature"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "ye",
+              "english": "who"
+            },
+            {
+              "sanskrit": "viduḥ",
+              "english": "know"
+            },
+            {
+              "sanskrit": "yānti",
+              "english": "approach"
+            },
+            {
+              "sanskrit": "te",
+              "english": "they"
+            },
+            {
+              "sanskrit": "param",
+              "english": "the Supreme"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

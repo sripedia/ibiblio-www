@@ -1,0 +1,3021 @@
+{
+  "verses": [
+    {
+      "verseNumber": 1,
+      "roman": "dhṛitarāśhtra uvācha\ndharma-kṣhetre kuru-kṣhetre samavetā yuyutsavaḥ\nmāmakāḥ pāṇḍavāśhchaiva kimakurvata sañjaya",
+      "summary_meaning": "Dhṛtarāṣṭra said: “O Sanjaya, what did my people and the Pāṇḍavas do, gathered together on the holy field of Kurukshetra, eager for battle?”",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "dhṛitarāśhtraḥ uvācha",
+              "english": "Dhritarashtra said"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "dharma-kṣhetre",
+              "english": "the land of dharma"
+            },
+            {
+              "sanskrit": "kuru-kṣhetre",
+              "english": "at Kurukshetra"
+            },
+            {
+              "sanskrit": "samavetāḥ",
+              "english": "having gathered"
+            },
+            {
+              "sanskrit": "yuyutsavaḥ",
+              "english": "desiring to fight"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "māmakāḥ",
+              "english": "my sons"
+            },
+            {
+              "sanskrit": "pāṇḍavāḥ",
+              "english": "the sons of Pandu"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "eva",
+              "english": "certainly"
+            },
+            {
+              "sanskrit": "kim",
+              "english": "what"
+            },
+            {
+              "sanskrit": "akurvata",
+              "english": "did they do"
+            },
+            {
+              "sanskrit": "sañjaya",
+              "english": "Sanjay"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "roman": "sañjaya uvācha\ndṛiṣhṭvā tu pāṇḍavānīkaṁ vyūḍhaṁ duryodhanastadā\nāchāryamupasaṅgamya rājā vachanamabravīt",
+      "summary_meaning": "Sanjaya said: King Duryodhana, upon seeing the Pandava army in battle array, approached his teacher Drona and said these words.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "sanjayaḥ uvācha",
+              "english": "Sanjay said"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "dṛiṣhṭvā",
+              "english": "on observing"
+            },
+            {
+              "sanskrit": "tu",
+              "english": "but"
+            },
+            {
+              "sanskrit": "pāṇḍava-anīkam",
+              "english": "the Pandava army"
+            },
+            {
+              "sanskrit": "vyūḍham",
+              "english": "standing in a military formation"
+            },
+            {
+              "sanskrit": "duryodhanaḥ",
+              "english": "King Duryodhan"
+            },
+            {
+              "sanskrit": "tadā",
+              "english": "then"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "āchāryam",
+              "english": "teacher"
+            },
+            {
+              "sanskrit": "upasaṅgamya",
+              "english": "approached"
+            },
+            {
+              "sanskrit": "rājā",
+              "english": "the king"
+            },
+            {
+              "sanskrit": "vachanam",
+              "english": "words"
+            },
+            {
+              "sanskrit": "abravīt",
+              "english": "spoke"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "roman": "paśhyaitāṁ pāṇḍu-putrāṇām āchārya mahatīṁ chamūm\nvyūḍhāṁ drupada-putreṇa tava śhiṣhyeṇa dhīmatā",
+      "summary_meaning": "Behold, O teacher, this mighty army of the Pandavas, arrayed by the son of Drupada, your intelligent disciple.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "paśhya",
+              "english": "behold"
+            },
+            {
+              "sanskrit": "etām",
+              "english": "this"
+            },
+            {
+              "sanskrit": "pāṇḍu-putrāṇām",
+              "english": "of the sons of Pandu"
+            },
+            {
+              "sanskrit": "āchārya",
+              "english": "respected teacher"
+            },
+            {
+              "sanskrit": "mahatīm",
+              "english": "mighty"
+            },
+            {
+              "sanskrit": "chamūm",
+              "english": "army"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "vyūḍhām",
+              "english": "arrayed in a military formation"
+            },
+            {
+              "sanskrit": "drupada-putreṇa",
+              "english": "son of Drupad, Dhrishtadyumna"
+            },
+            {
+              "sanskrit": "tava",
+              "english": "by your"
+            },
+            {
+              "sanskrit": "śhiṣhyeṇa",
+              "english": "disciple"
+            },
+            {
+              "sanskrit": "dhī-matā",
+              "english": "intelligent"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "roman": "atra śhūrā maheṣhvāsā bhīmārjuna-samā yudhi\nyuyudhāno virāṭaśhcha drupadaśhcha mahā-rathaḥ",
+      "summary_meaning": "There (in that army) are heroes, great bowmen, such as Bhima and Arjuna; Yuyudhana, Virata, and Drupada, a mighty warrior;",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "atra",
+              "english": "here"
+            },
+            {
+              "sanskrit": "śhūrāḥ",
+              "english": "powerful warriors"
+            },
+            {
+              "sanskrit": "mahā-iṣhu-āsāḥ",
+              "english": "great bowmen"
+            },
+            {
+              "sanskrit": "bhīma-arjuna-samāḥ",
+              "english": "equal to Bheem and Arjun"
+            },
+            {
+              "sanskrit": "yudhi",
+              "english": "in military prowess"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "yuyudhānaḥ",
+              "english": "Yuyudhan"
+            },
+            {
+              "sanskrit": "virāṭaḥ",
+              "english": "Virat"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "drupadaḥ",
+              "english": "Drupad"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "also"
+            },
+            {
+              "sanskrit": "mahā-rathaḥ",
+              "english": "warriors who could single handedly match the strength of ten thousand ordinary warriors"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "roman": "dhṛiṣhṭaketuśhchekitānaḥ kāśhirājaśhcha vīryavān\npurujit kuntibhojaśhcha śhaibyaśhcha nara-puṅgavaḥ",
+      "summary_meaning": "Dhrstaketu, Cekitana, the valiant king of Kasi, Purujit, Kuntibhoja, and Saibya, the best among men;",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "dhṛiṣhṭaketuḥ",
+              "english": "Dhrishtaketu"
+            },
+            {
+              "sanskrit": "chekitānaḥ",
+              "english": "Chekitan"
+            },
+            {
+              "sanskrit": "kāśhirājaḥ",
+              "english": "Kashiraj"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "vīrya-vān",
+              "english": "heroic"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "purujit",
+              "english": "Purujit"
+            },
+            {
+              "sanskrit": "kuntibhojaḥ",
+              "english": "Kuntibhoj"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "śaibyaḥ",
+              "english": "Shaibya"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "nara-puṅgavaḥ",
+              "english": "best of men"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 6,
+      "roman": "yudhāmanyuśhcha vikrānta uttamaujāśhcha vīryavān\nsaubhadro draupadeyāśhcha sarva eva mahā-rathāḥ",
+      "summary_meaning": "Yudhamanyu, the valiant one, and Uttamaujas, the strong one; and also the son of Subhadra, as well as the sons of Draupadi, all mighty warriors.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "yudhāmanyuḥ",
+              "english": "Yudhamanyu"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "vikrāntaḥ",
+              "english": "courageous"
+            },
+            {
+              "sanskrit": "uttamaujāḥ",
+              "english": "Uttamauja"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "vīrya-vān",
+              "english": "gallant"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "saubhadraḥ",
+              "english": "the son of Subhadra"
+            },
+            {
+              "sanskrit": "draupadeyāḥ",
+              "english": "the sons of Draupadi"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "sarve",
+              "english": "all"
+            },
+            {
+              "sanskrit": "eva",
+              "english": "indeed"
+            },
+            {
+              "sanskrit": "mahā-rathāḥ",
+              "english": "warriors who could single handedly match the strength of ten thousand ordinary warriors"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 7,
+      "roman": "asmākaṁ tu viśhiṣhṭā ye tānnibodha dwijottama\nnāyakā mama sainyasya sanjñārthaṁ tānbravīmi te",
+      "summary_meaning": "Know, O best of Brahmanas, those who are important on our side—those who are the commanders of my army. I shall name them to refresh your memory.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "asmākam",
+              "english": "ours"
+            },
+            {
+              "sanskrit": "tu",
+              "english": "but"
+            },
+            {
+              "sanskrit": "viśhiṣhṭāḥ",
+              "english": "special"
+            },
+            {
+              "sanskrit": "ye",
+              "english": "who"
+            },
+            {
+              "sanskrit": "tān",
+              "english": "them"
+            },
+            {
+              "sanskrit": "nibodha",
+              "english": "be informed"
+            },
+            {
+              "sanskrit": "dwija-uttama",
+              "english": "best of Brahmnis"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "nāyakāḥ",
+              "english": "principal generals"
+            },
+            {
+              "sanskrit": "mama",
+              "english": "our"
+            },
+            {
+              "sanskrit": "sainyasya",
+              "english": "of army"
+            },
+            {
+              "sanskrit": "sanjñā-artham",
+              "english": "for information"
+            },
+            {
+              "sanskrit": "tān",
+              "english": "them"
+            },
+            {
+              "sanskrit": "bravīmi",
+              "english": "I recount"
+            },
+            {
+              "sanskrit": "te",
+              "english": "unto you"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 8,
+      "roman": "bhavānbhīṣhmaśhcha karṇaśhcha kṛipaśhcha samitiñjayaḥ\naśhvatthāmā vikarṇaśhcha saumadattis tathaiva cha",
+      "summary_meaning": "Yourself, Bhisma, Karna, the victorious Krpa, Asvatthama, Vikarna, and Jayadratha, the son of Somadatta;",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "bhavān",
+              "english": "yourself"
+            },
+            {
+              "sanskrit": "bhīṣhmaḥ",
+              "english": "Bheeshma"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "karṇaḥ",
+              "english": "Karna"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "kṛipaḥ",
+              "english": "Kripa"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "samitim-jayaḥ",
+              "english": "victorious in battle"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "aśhvatthāmā",
+              "english": "Ashvatthama"
+            },
+            {
+              "sanskrit": "vikarṇaḥ",
+              "english": "Vikarna"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "saumadattiḥ",
+              "english": "Bhurishrava"
+            },
+            {
+              "sanskrit": "tathā",
+              "english": "thus"
+            },
+            {
+              "sanskrit": "eva",
+              "english": "even"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "also"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 9,
+      "roman": "anye cha bahavaḥ śhūrā madarthe tyaktajīvitāḥ\nnānā-śhastra-praharaṇāḥ sarve yuddha-viśhāradāḥ",
+      "summary_meaning": "And there are many other heroes who are determined to give up their lives for my sake. They are all experts in using manifold missiles and dexterous in battle.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "anye",
+              "english": "others"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "also"
+            },
+            {
+              "sanskrit": "bahavaḥ",
+              "english": "many"
+            },
+            {
+              "sanskrit": "śhūrāḥ",
+              "english": "heroic warriors"
+            },
+            {
+              "sanskrit": "mat-arthe",
+              "english": "for my sake"
+            },
+            {
+              "sanskrit": "tyakta-jīvitāḥ",
+              "english": "prepared to lay down their lives"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "nānā-śhastra-praharaṇāḥ",
+              "english": "equipped with various kinds of weapons"
+            },
+            {
+              "sanskrit": "sarve",
+              "english": "all"
+            },
+            {
+              "sanskrit": "yuddha-viśhāradāḥ",
+              "english": "skilled in the art of warfare"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 10,
+      "roman": "aparyāptaṁ tadasmākaṁ balaṁ bhīṣhmābhirakṣhitam\nparyāptaṁ tvidameteṣhāṁ balaṁ bhīmābhirakṣhitam",
+      "summary_meaning": "Our force is inadequate, guarded by Bhisma, while their force is adequate, guarded by Bhima.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "aparyāptam",
+              "english": "unlimited"
+            },
+            {
+              "sanskrit": "tat",
+              "english": "that"
+            },
+            {
+              "sanskrit": "asmākam",
+              "english": "ours"
+            },
+            {
+              "sanskrit": "balam",
+              "english": "strength"
+            },
+            {
+              "sanskrit": "bhīṣhma",
+              "english": "by Grandsire Bheeshma"
+            },
+            {
+              "sanskrit": "abhirakṣhitam",
+              "english": "safely marshalled"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "paryāptam",
+              "english": "limited"
+            },
+            {
+              "sanskrit": "tu",
+              "english": "but"
+            },
+            {
+              "sanskrit": "idam",
+              "english": "this"
+            },
+            {
+              "sanskrit": "eteṣhām",
+              "english": "their"
+            },
+            {
+              "sanskrit": "balam",
+              "english": "strength"
+            },
+            {
+              "sanskrit": "bhīma",
+              "english": "Bheem"
+            },
+            {
+              "sanskrit": "abhirakṣhitam",
+              "english": "carefully marshalled"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 11,
+      "roman": "ayaneṣhu cha sarveṣhu yathā-bhāgamavasthitāḥ\nbhīṣhmamevābhirakṣhantu bhavantaḥ sarva eva hi",
+      "summary_meaning": "Therefore, all of you, taking your places firmly in your respective divisions, should guard Bhisma at all costs.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "ayaneṣhu",
+              "english": "at the strategic points"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "also"
+            },
+            {
+              "sanskrit": "sarveṣhu",
+              "english": "all"
+            },
+            {
+              "sanskrit": "yathā-bhāgam",
+              "english": "in respective position"
+            },
+            {
+              "sanskrit": "avasthitāḥ",
+              "english": "situated"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "bhīṣhmam",
+              "english": "to Grandsire Bheeshma"
+            },
+            {
+              "sanskrit": "eva",
+              "english": "only"
+            },
+            {
+              "sanskrit": "abhirakṣhantu",
+              "english": "defend"
+            },
+            {
+              "sanskrit": "bhavantaḥ",
+              "english": "you"
+            },
+            {
+              "sanskrit": "sarve",
+              "english": "all"
+            },
+            {
+              "sanskrit": "eva hi",
+              "english": "even as"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 12,
+      "roman": "tasya sañjanayan harṣhaṁ kuru-vṛiddhaḥ pitāmahaḥ\nsiṁha-nādaṁ vinadyochchaiḥ śhaṅkhaṁ dadhmau pratāpavān",
+      "summary_meaning": "Then the valiant grandsire Bhisma, the senior-most of the Kuru clan, roared like a lion and blew his conch with the intention of cheering up Duryodhana.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "tasya",
+              "english": "his"
+            },
+            {
+              "sanskrit": "sañjanayan",
+              "english": "causing"
+            },
+            {
+              "sanskrit": "harṣham",
+              "english": "joy"
+            },
+            {
+              "sanskrit": "kuru-vṛiddhaḥ",
+              "english": "the grand old man of the Kuru dynasty (Bheeshma)"
+            },
+            {
+              "sanskrit": "pitāmahaḥ",
+              "english": "grandfather"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "sinha-nādam",
+              "english": "lion’s roar"
+            },
+            {
+              "sanskrit": "vinadya",
+              "english": "sounding"
+            },
+            {
+              "sanskrit": "uchchaiḥ",
+              "english": "very loudly"
+            },
+            {
+              "sanskrit": "śhaṅkham",
+              "english": "conch shell"
+            },
+            {
+              "sanskrit": "dadhmau",
+              "english": "blew"
+            },
+            {
+              "sanskrit": "pratāpa-vān",
+              "english": "the glorious"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 13,
+      "roman": "tataḥ śhaṅkhāśhcha bheryaśhcha paṇavānaka-gomukhāḥ\nsahasaivābhyahanyanta sa śhabdastumulo ’bhavat",
+      "summary_meaning": "Then suddenly conchs, kettle drums, trumpets, tabors, and blow horns blared forth, and the sound was terrific.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "tataḥ",
+              "english": "thereafter"
+            },
+            {
+              "sanskrit": "śhaṅkhāḥ",
+              "english": "conches"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "bheryaḥ",
+              "english": "bugles"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "paṇava-ānaka",
+              "english": "drums and kettledrums"
+            },
+            {
+              "sanskrit": "go-mukhāḥ",
+              "english": "trumpets"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "sahasā",
+              "english": "suddenly"
+            },
+            {
+              "sanskrit": "eva",
+              "english": "indeed"
+            },
+            {
+              "sanskrit": "abhyahanyanta",
+              "english": "blared forth"
+            },
+            {
+              "sanskrit": "saḥ",
+              "english": "that"
+            },
+            {
+              "sanskrit": "śhabdaḥ",
+              "english": "sound"
+            },
+            {
+              "sanskrit": "tumulaḥ",
+              "english": "overwhelming"
+            },
+            {
+              "sanskrit": "abhavat",
+              "english": "was"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 14,
+      "roman": "tataḥ śhvetairhayairyukte mahati syandane sthitau\nmādhavaḥ pāṇḍavaśhchaiva divyau śhaṅkhau pradadhmatuḥ",
+      "summary_meaning": "Then Sri Krishna and Arjuna, stationed in their great chariot yoked with white horses, blew their divine conchs.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "tataḥ",
+              "english": "then"
+            },
+            {
+              "sanskrit": "śhvetaiḥ",
+              "english": "by white"
+            },
+            {
+              "sanskrit": "hayaiḥ",
+              "english": "horses"
+            },
+            {
+              "sanskrit": "yukte",
+              "english": "yoked"
+            },
+            {
+              "sanskrit": "mahati",
+              "english": "glorious"
+            },
+            {
+              "sanskrit": "syandane",
+              "english": "chariot"
+            },
+            {
+              "sanskrit": "sthitau",
+              "english": "seated"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "mādhavaḥ",
+              "english": "Shree Krishna, the husband of the goddess of fortune, Lakshmi"
+            },
+            {
+              "sanskrit": "pāṇḍavaḥ",
+              "english": "Arjun"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "eva",
+              "english": "also"
+            },
+            {
+              "sanskrit": "divyau",
+              "english": "Divine"
+            },
+            {
+              "sanskrit": "śhaṅkhau",
+              "english": "conch shells"
+            },
+            {
+              "sanskrit": "pradadhmatuḥ",
+              "english": "blew"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 15,
+      "roman": "pāñchajanyaṁ hṛiṣhīkeśho devadattaṁ dhanañjayaḥ\npauṇḍraṁ dadhmau mahā-śhaṅkhaṁ bhīma-karmā vṛikodaraḥ",
+      "summary_meaning": "Sri Krishna blew his conch, Pancajanya, Arjuna his Devadatta, and Bhima of terrible deeds blew his great conch, Paundra.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "pāñchajanyam",
+              "english": "the conch shell named Panchajanya"
+            },
+            {
+              "sanskrit": "hṛiṣhīka-īśhaḥ",
+              "english": "Shree Krishna, the Lord of the mind and senses"
+            },
+            {
+              "sanskrit": "devadattam",
+              "english": "the conch shell named Devadutta"
+            },
+            {
+              "sanskrit": "dhanam-jayaḥ",
+              "english": "Arjun, the winner of wealth"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "pauṇḍram",
+              "english": "the conch named Paundra"
+            },
+            {
+              "sanskrit": "dadhmau",
+              "english": "blew"
+            },
+            {
+              "sanskrit": "mahā-śhaṅkham",
+              "english": "mighty conch"
+            },
+            {
+              "sanskrit": "bhīma-karmā",
+              "english": "one who performs herculean tasks"
+            },
+            {
+              "sanskrit": "vṛika-udaraḥ",
+              "english": "Bheem, the voracious eater"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 16,
+      "roman": "anantavijayaṁ rājā kuntī-putro yudhiṣhṭhiraḥ\nnakulaḥ sahadevaśhcha sughoṣha-maṇipuṣhpakau",
+      "summary_meaning": "King Yudhisthira, the son of Kunti, blew his conch, Anantavijaya, and Nakula and Sahadeva blew their conchs, Sughosa and Manipuspaka.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "ananta-vijayam",
+              "english": "the conch named Anantavijay"
+            },
+            {
+              "sanskrit": "rājā",
+              "english": "king"
+            },
+            {
+              "sanskrit": "kuntī-putraḥ",
+              "english": "son of Kunti"
+            },
+            {
+              "sanskrit": "yudhiṣhṭhiraḥ",
+              "english": "Yudhishthir"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "nakulaḥ",
+              "english": "Nakul"
+            },
+            {
+              "sanskrit": "sahadevaḥ",
+              "english": "Sahadev"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "sughoṣha-maṇipuṣhpakau",
+              "english": "the conche shells named Sughosh and Manipushpak"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 17,
+      "roman": "kāśhyaśhcha parameṣhvāsaḥ śhikhaṇḍī cha mahā-rathaḥ\ndhṛiṣhṭadyumno virāṭaśhcha sātyakiśh chāparājitaḥ",
+      "summary_meaning": "And the King of Kasi, the supreme bowman, Sikandi the mighty warrior, Dhrstadyumna, and Virata; and Satyaki, the invincible;",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "kāśhyaḥ",
+              "english": "King of Kashi"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "parama-iṣhu-āsaḥ",
+              "english": "the excellent archer"
+            },
+            {
+              "sanskrit": "śhikhaṇḍī",
+              "english": "Shikhandi"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "also"
+            },
+            {
+              "sanskrit": "mahā-rathaḥ",
+              "english": "warriors who could single handedly match the strength of ten thousand ordinary warriors"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "dhṛiṣhṭadyumnaḥ",
+              "english": "Dhrishtadyumna"
+            },
+            {
+              "sanskrit": "virāṭaḥ",
+              "english": "Virat"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "sātyakiḥ",
+              "english": "Satyaki"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "aparājitaḥ",
+              "english": "invincible"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 18,
+      "roman": "drupado draupadeyāśhcha sarvaśhaḥ pṛithivī-pate\nsaubhadraśhcha mahā-bāhuḥ śhaṅkhāndadhmuḥ pṛithak pṛithak",
+      "summary_meaning": "Drupada and the sons of Draupadi, as well as the strong-armed son of Subhadra—all, O King, blew their respective conchs again and again.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "drupadaḥ",
+              "english": "Drupad"
+            },
+            {
+              "sanskrit": "draupadeyāḥ",
+              "english": "the five sons of Draupadi"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "sarvaśhaḥ",
+              "english": "all"
+            },
+            {
+              "sanskrit": "pṛithivī-pate",
+              "english": "Ruler of the earth"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "saubhadraḥ",
+              "english": "Abhimanyu, the son of Subhadra"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "also"
+            },
+            {
+              "sanskrit": "mahā-bāhuḥ",
+              "english": "the mighty-armed"
+            },
+            {
+              "sanskrit": "śhaṅkhān",
+              "english": "conch shells"
+            },
+            {
+              "sanskrit": "dadhmuḥ",
+              "english": "blew"
+            },
+            {
+              "sanskrit": "pṛithak pṛithak",
+              "english": "individually"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 19,
+      "roman": "sa ghoṣho dhārtarāṣhṭrāṇāṁ hṛidayāni vyadārayat\nnabhaśhcha pṛithivīṁ chaiva tumulo nunādayan",
+      "summary_meaning": "And that tumultuous uproar, reverberating through heaven and earth, rent the hearts of Dhrtarastra's sons.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "saḥ",
+              "english": "that"
+            },
+            {
+              "sanskrit": "ghoṣhaḥ",
+              "english": "sound"
+            },
+            {
+              "sanskrit": "dhārtarāṣhṭrāṇām",
+              "english": "of Dhritarashtra’s sons"
+            },
+            {
+              "sanskrit": "hṛidayāni",
+              "english": "hearts"
+            },
+            {
+              "sanskrit": "vyadārayat",
+              "english": "shattered"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "nabhaḥ",
+              "english": "the sky"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "pṛithivīm",
+              "english": "the earth"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "eva",
+              "english": "certainly"
+            },
+            {
+              "sanskrit": "tumulaḥ",
+              "english": "terrific sound"
+            },
+            {
+              "sanskrit": "abhyanunādayan",
+              "english": "thundering"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 20,
+      "roman": "atha vyavasthitān dṛiṣhṭvā dhārtarāṣhṭrān kapi-dhwajaḥ\npravṛitte śhastra-sampāte dhanurudyamya pāṇḍavaḥ",
+      "summary_meaning": "Then Arjuna, whose banner crest was Hanuman, on beholding the sons of Dhrtarastra arrayed, took up his bow, while missiles were beginning to fly.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "atha",
+              "english": "thereupon"
+            },
+            {
+              "sanskrit": "vyavasthitān",
+              "english": "arrayed"
+            },
+            {
+              "sanskrit": "dṛiṣhṭvā",
+              "english": "seeing"
+            },
+            {
+              "sanskrit": "dhārtarāṣhṭrān",
+              "english": "Dhritarashtra’s sons"
+            },
+            {
+              "sanskrit": "kapi-dwajaḥ",
+              "english": "the Monkey Bannered"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "pravṛitte",
+              "english": "about to commence"
+            },
+            {
+              "sanskrit": "śhastra-sampāte",
+              "english": "to use the weapons"
+            },
+            {
+              "sanskrit": "dhanuḥ",
+              "english": "bow"
+            },
+            {
+              "sanskrit": "udyamya",
+              "english": "taking up"
+            },
+            {
+              "sanskrit": "pāṇḍavaḥ",
+              "english": "Arjun, the son of Pandu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 21,
+      "roman": "hṛiṣhīkeśhaṁ tadā vākyam idam āha mahī-pate\narjuna uvācha\nsenayor ubhayor madhye rathaṁ sthāpaya me ’chyuta",
+      "summary_meaning": "And he spoke, O Lord of the Earth, these words to Sri Krishna: Arjuna said, “Draw up my chariot, O Krishna, between the two armies.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "hṛiṣhīkeśham",
+              "english": "to Shree Krishna"
+            },
+            {
+              "sanskrit": "tadā",
+              "english": "at that time"
+            },
+            {
+              "sanskrit": "vākyam",
+              "english": "words"
+            },
+            {
+              "sanskrit": "idam",
+              "english": "these"
+            },
+            {
+              "sanskrit": "āha",
+              "english": "said"
+            },
+            {
+              "sanskrit": "mahī-pate",
+              "english": "King"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "arjunaḥ uvācha",
+              "english": "Arjun said"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "senayoḥ",
+              "english": "armies"
+            },
+            {
+              "sanskrit": "ubhayoḥ",
+              "english": "both"
+            },
+            {
+              "sanskrit": "madhye",
+              "english": "in the middle"
+            },
+            {
+              "sanskrit": "ratham",
+              "english": "chariot"
+            },
+            {
+              "sanskrit": "sthāpaya",
+              "english": "place"
+            },
+            {
+              "sanskrit": "me",
+              "english": "my"
+            },
+            {
+              "sanskrit": "achyuta",
+              "english": "Shree Krishna, the infallible One"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 22,
+      "roman": "yāvadetān nirīkṣhe ’haṁ yoddhu-kāmān avasthitān\nkairmayā saha yoddhavyam asmin raṇa-samudyame",
+      "summary_meaning": "So that I may have a good look at those who are standing, eager to fight, and know with whom I must fight in this enterprise of war.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "yāvat",
+              "english": "as many as"
+            },
+            {
+              "sanskrit": "etān",
+              "english": "these"
+            },
+            {
+              "sanskrit": "nirīkṣhe",
+              "english": "look"
+            },
+            {
+              "sanskrit": "aham",
+              "english": "I"
+            },
+            {
+              "sanskrit": "yoddhu-kāmān",
+              "english": "for the battle"
+            },
+            {
+              "sanskrit": "avasthitān",
+              "english": "arrayed"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "kaiḥ",
+              "english": "with whom"
+            },
+            {
+              "sanskrit": "mayā",
+              "english": "by me"
+            },
+            {
+              "sanskrit": "saha",
+              "english": "together"
+            },
+            {
+              "sanskrit": "yoddhavyam",
+              "english": "must fight"
+            },
+            {
+              "sanskrit": "asmin",
+              "english": "in this"
+            },
+            {
+              "sanskrit": "raṇa-samudyame",
+              "english": "great combat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 23,
+      "roman": "yotsyamānān avekṣhe ’haṁ ya ete ’tra samāgatāḥ\ndhārtarāṣhṭrasya durbuddher yuddhe priya-chikīrṣhavaḥ",
+      "summary_meaning": "I wish to see those gathered here ready to fight in this battle in order to please the evil-minded son of Dhrtarashtra.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "yotsyamānān",
+              "english": "those who have come to fight"
+            },
+            {
+              "sanskrit": "avekṣhe aham",
+              "english": "I desire to see"
+            },
+            {
+              "sanskrit": "ye",
+              "english": "who"
+            },
+            {
+              "sanskrit": "ete",
+              "english": "those"
+            },
+            {
+              "sanskrit": "atra",
+              "english": "here"
+            },
+            {
+              "sanskrit": "samāgatāḥ",
+              "english": "assembled"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "dhārtarāṣhṭrasya",
+              "english": "of Dhritarashtra’s son"
+            },
+            {
+              "sanskrit": "durbuddheḥ",
+              "english": "evil-minded"
+            },
+            {
+              "sanskrit": "yuddhe",
+              "english": "in the fight"
+            },
+            {
+              "sanskrit": "priya-chikīrṣhavaḥ",
+              "english": "wishing to please"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 24,
+      "roman": "sañjaya uvācha\nevam ukto hṛiṣhīkeśho guḍākeśhena bhārata\nsenayor ubhayor madhye sthāpayitvā rathottamam",
+      "summary_meaning": "Sanjaya said: Thus addressed by Arjuna, Sri Krishna drew up the best of chariots between the two armies, in full view of Bhisma, Drona, and all the other kings, O Dhrtarastra. He then said, \"O Arjuna, behold these assembled Kauravas.\"",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "sañjayaḥ uvācha",
+              "english": "Sanjay said"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "evam",
+              "english": "thus"
+            },
+            {
+              "sanskrit": "uktaḥ",
+              "english": "addressed"
+            },
+            {
+              "sanskrit": "hṛiṣhīkeśhaḥ",
+              "english": "Shree Krishna, the Lord of the senses"
+            },
+            {
+              "sanskrit": "guḍākeśhena",
+              "english": "by Arjun, the conqueror of sleep"
+            },
+            {
+              "sanskrit": "bhārata",
+              "english": "descendant of Bharat"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "senayoḥ",
+              "english": "armies"
+            },
+            {
+              "sanskrit": "ubhayoḥ",
+              "english": "the two"
+            },
+            {
+              "sanskrit": "madhye",
+              "english": "between"
+            },
+            {
+              "sanskrit": "sthāpayitvā",
+              "english": "having drawn"
+            },
+            {
+              "sanskrit": "ratha-uttamam",
+              "english": "magnificent chariot"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 25,
+      "roman": "bhīṣhma-droṇa-pramukhataḥ sarveṣhāṁ cha mahī-kṣhitām\nuvācha pārtha paśhyaitān samavetān kurūn iti",
+      "summary_meaning": "Sanjaya said: Thus addressed by Arjuna, Sri Krishna drew up the best of chariots between the two armies, in full view of Bhisma, Drona, and all the other kings, O Dhrtarastra. He then said, \"O Arjuna, behold these assembled Kauravas.\"",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "bhīṣhma",
+              "english": "Grandsire Bheeshma"
+            },
+            {
+              "sanskrit": "droṇa",
+              "english": "Dronacharya"
+            },
+            {
+              "sanskrit": "pramukhataḥ",
+              "english": "in the presence"
+            },
+            {
+              "sanskrit": "sarveṣhām",
+              "english": "all"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "mahī-kṣhitām",
+              "english": "other kings"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "uvācha",
+              "english": "said"
+            },
+            {
+              "sanskrit": "pārtha",
+              "english": "Arjun, the son of Pritha"
+            },
+            {
+              "sanskrit": "paśhya",
+              "english": "behold"
+            },
+            {
+              "sanskrit": "etān",
+              "english": "these"
+            },
+            {
+              "sanskrit": "samavetān",
+              "english": "gathered"
+            },
+            {
+              "sanskrit": "kurūn",
+              "english": "descendants of Kuru"
+            },
+            {
+              "sanskrit": "iti",
+              "english": "thus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 26,
+      "roman": "tatrāpaśhyat sthitān pārthaḥ pitṝīn atha pitāmahān\nāchāryān mātulān bhrātṝīn putrān pautrān sakhīṁs tathā",
+      "summary_meaning": "Then, as Arjuna looked on, he saw standing there fathers, grandfathers, teachers, uncles, brothers, sons, grandsons, and comrades.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "tatra",
+              "english": "there"
+            },
+            {
+              "sanskrit": "apaśhyat",
+              "english": "saw"
+            },
+            {
+              "sanskrit": "sthitān",
+              "english": "stationed"
+            },
+            {
+              "sanskrit": "pārthaḥ",
+              "english": "Arjun"
+            },
+            {
+              "sanskrit": "pitṝīn",
+              "english": "fathers"
+            },
+            {
+              "sanskrit": "atha",
+              "english": "thereafter"
+            },
+            {
+              "sanskrit": "pitāmahān",
+              "english": "grandfathers"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "āchāryān",
+              "english": "teachers"
+            },
+            {
+              "sanskrit": "mātulān",
+              "english": "maternal uncles"
+            },
+            {
+              "sanskrit": "bhrātṝīn",
+              "english": "brothers"
+            },
+            {
+              "sanskrit": "putrān",
+              "english": "sons"
+            },
+            {
+              "sanskrit": "pautrān",
+              "english": "grandsons"
+            },
+            {
+              "sanskrit": "sakhīn",
+              "english": "friends"
+            },
+            {
+              "sanskrit": "tathā",
+              "english": "also"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 27,
+      "roman": "śhvaśhurān suhṛidaśh chaiva senayor ubhayor api\ntān samīkṣhya sa kaunteyaḥ sarvān bandhūn avasthitān",
+      "summary_meaning": "Fathers-in-law and dear friends in both armies, when Arjuna saw all these kinsmen arrayed,",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "śhvaśhurān",
+              "english": "fathers-in-law"
+            },
+            {
+              "sanskrit": "suhṛidaḥ",
+              "english": "well-wishers"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "eva",
+              "english": "indeed"
+            },
+            {
+              "sanskrit": "senayoḥ",
+              "english": "armies"
+            },
+            {
+              "sanskrit": "ubhayoḥ",
+              "english": "in both armies"
+            },
+            {
+              "sanskrit": "api",
+              "english": "also"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "tān",
+              "english": "these"
+            },
+            {
+              "sanskrit": "samīkṣhya",
+              "english": "on seeing"
+            },
+            {
+              "sanskrit": "saḥ",
+              "english": "they"
+            },
+            {
+              "sanskrit": "kaunteyaḥ",
+              "english": "Arjun, the son of Kunti"
+            },
+            {
+              "sanskrit": "sarvān",
+              "english": "all"
+            },
+            {
+              "sanskrit": "bandhūn",
+              "english": "relatives"
+            },
+            {
+              "sanskrit": "avasthitān",
+              "english": "present"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 28,
+      "roman": "kṛipayā parayāviṣhṭo viṣhīdann idam abravīt\narjuna uvācha\ndṛiṣhṭvemaṁ sva-janaṁ kṛiṣhṇa yuyutsuṁ samupasthitam",
+      "summary_meaning": "He was filled with deep compassion and said these words in despair:",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "kṛipayā",
+              "english": "by compassion"
+            },
+            {
+              "sanskrit": "parayā",
+              "english": "great"
+            },
+            {
+              "sanskrit": "āviṣhṭaḥ",
+              "english": "overwhelmed"
+            },
+            {
+              "sanskrit": "viṣhīdan",
+              "english": "deep sorrow"
+            },
+            {
+              "sanskrit": "idam",
+              "english": "this"
+            },
+            {
+              "sanskrit": "abravīt",
+              "english": "spoke"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "arjunaḥ uvācha",
+              "english": "Arjun said"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "dṛiṣhṭvā",
+              "english": "on seeing"
+            },
+            {
+              "sanskrit": "imam",
+              "english": "these"
+            },
+            {
+              "sanskrit": "sva-janam",
+              "english": "kinsmen"
+            },
+            {
+              "sanskrit": "kṛiṣhṇa",
+              "english": "Krishna"
+            },
+            {
+              "sanskrit": "yuyutsum",
+              "english": "eager to fight"
+            },
+            {
+              "sanskrit": "samupasthitam",
+              "english": "present"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 29,
+      "roman": "sīdanti mama gātrāṇi mukhaṁ cha pariśhuṣhyati\nvepathuśh cha śharīre me roma-harṣhaśh cha jāyate",
+      "summary_meaning": "My limbs have weakened, my mouth has become parched, my body is trembling, and my hairs are standing on end.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "sīdanti",
+              "english": "quivering"
+            },
+            {
+              "sanskrit": "mama",
+              "english": "my"
+            },
+            {
+              "sanskrit": "gātrāṇi",
+              "english": "limbs"
+            },
+            {
+              "sanskrit": "mukham",
+              "english": "mouth"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "pariśhuṣhyati",
+              "english": "is drying up"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "vepathuḥ",
+              "english": "shuddering"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "śharīre",
+              "english": "on the body"
+            },
+            {
+              "sanskrit": "me",
+              "english": "my"
+            },
+            {
+              "sanskrit": "roma-harṣhaḥ",
+              "english": "standing of bodily hair on end"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "also"
+            },
+            {
+              "sanskrit": "jāyate",
+              "english": "is happening"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 30,
+      "roman": "gāṇḍīvaṁ sraṁsate hastāt tvak chaiva paridahyate\nna cha śhaknomy avasthātuṁ bhramatīva cha me manaḥ",
+      "summary_meaning": "The bow Gandiva slips from my hand and my skin is burning. I can no longer stand. My mind seems to be reeling.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "gāṇḍīvam",
+              "english": "Arjun’s bow"
+            },
+            {
+              "sanskrit": "sraṁsate",
+              "english": "is slipping"
+            },
+            {
+              "sanskrit": "hastāt",
+              "english": "from (my) hand"
+            },
+            {
+              "sanskrit": "tvak",
+              "english": "skin"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "eva",
+              "english": "indeed"
+            },
+            {
+              "sanskrit": "paridahyate",
+              "english": "is burning all over"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "na",
+              "english": "not"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "śhaknomi",
+              "english": "am able"
+            },
+            {
+              "sanskrit": "avasthātum",
+              "english": "remain steady"
+            },
+            {
+              "sanskrit": "bhramati iva",
+              "english": "whirling like"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "me",
+              "english": "my"
+            },
+            {
+              "sanskrit": "manaḥ",
+              "english": "mind"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 31,
+      "roman": "nimittāni cha paśhyāmi viparītāni keśhava\nna cha śhreyo ’nupaśhyāmi hatvā sva-janam āhave",
+      "summary_meaning": "I see, Kṛṣṇa, inauspicious omens. I foresee no good in slaying my kinsmen in battle.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "nimittāni",
+              "english": "omens"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "paśhyāmi",
+              "english": "I see"
+            },
+            {
+              "sanskrit": "viparītāni",
+              "english": "misfortune"
+            },
+            {
+              "sanskrit": "keśhava",
+              "english": "Shree Krishna, killer of the Keshi demon"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "na",
+              "english": "not"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "also"
+            },
+            {
+              "sanskrit": "śhreyaḥ",
+              "english": "good"
+            },
+            {
+              "sanskrit": "anupaśhyāmi",
+              "english": "I foresee"
+            },
+            {
+              "sanskrit": "hatvā",
+              "english": "from killing"
+            },
+            {
+              "sanskrit": "sva-janam",
+              "english": "kinsmen"
+            },
+            {
+              "sanskrit": "āhave",
+              "english": "in battle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 32,
+      "roman": "na kāṅkṣhe vijayaṁ kṛiṣhṇa na cha rājyaṁ sukhāni cha\nkiṁ no rājyena govinda kiṁ bhogair jīvitena vā",
+      "summary_meaning": "I desire no victory, nor empire, nor pleasures. What have we to do with empire, O Krishna, or enjoyment, or even life?",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "na",
+              "english": "nor"
+            },
+            {
+              "sanskrit": "kāṅkṣhe",
+              "english": "do I desire"
+            },
+            {
+              "sanskrit": "vijayam",
+              "english": "victory"
+            },
+            {
+              "sanskrit": "kṛiṣhṇa",
+              "english": "Krishna"
+            },
+            {
+              "sanskrit": "na",
+              "english": "nor"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "as well"
+            },
+            {
+              "sanskrit": "rājyam",
+              "english": "kingdom"
+            },
+            {
+              "sanskrit": "sukhāni",
+              "english": "happiness"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "also"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "kim",
+              "english": "what"
+            },
+            {
+              "sanskrit": "naḥ",
+              "english": "to us"
+            },
+            {
+              "sanskrit": "rājyena",
+              "english": "by kingdom"
+            },
+            {
+              "sanskrit": "govinda",
+              "english": "Krishna, he who gives pleasure to the senses, he who is fond of cows"
+            },
+            {
+              "sanskrit": "kim",
+              "english": "what?"
+            },
+            {
+              "sanskrit": "bhogaiḥ",
+              "english": "pleasures"
+            },
+            {
+              "sanskrit": "jīvitena",
+              "english": "life"
+            },
+            {
+              "sanskrit": "vā",
+              "english": "or"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 33,
+      "roman": "yeṣhām arthe kāṅkṣhitaṁ no rājyaṁ bhogāḥ sukhāni cha\nta ime ’vasthitā yuddhe prāṇāṁs tyaktvā dhanāni cha",
+      "summary_meaning": "Those for whose sake we desire empire, enjoyment, and pleasures, stand here in war, renouncing life and wealth.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "yeṣhām",
+              "english": "for whose"
+            },
+            {
+              "sanskrit": "arthe",
+              "english": "sake"
+            },
+            {
+              "sanskrit": "kāṅkṣhitam",
+              "english": "coveted for"
+            },
+            {
+              "sanskrit": "naḥ",
+              "english": "by us"
+            },
+            {
+              "sanskrit": "rājyam",
+              "english": "kingdom"
+            },
+            {
+              "sanskrit": "bhogāḥ",
+              "english": "pleasures"
+            },
+            {
+              "sanskrit": "sukhāni",
+              "english": "happiness"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "also"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "te",
+              "english": "they"
+            },
+            {
+              "sanskrit": "ime",
+              "english": "these"
+            },
+            {
+              "sanskrit": "avasthitāḥ",
+              "english": "situated"
+            },
+            {
+              "sanskrit": "yuddhe",
+              "english": "for battle"
+            },
+            {
+              "sanskrit": "prāṇān",
+              "english": "lives"
+            },
+            {
+              "sanskrit": "tyaktvā",
+              "english": "giving up"
+            },
+            {
+              "sanskrit": "dhanāni",
+              "english": "wealth"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "also"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 34,
+      "roman": "āchāryāḥ pitaraḥ putrās tathaiva cha pitāmahāḥ\nmātulāḥ śhvaśhurāḥ pautrāḥ śhyālāḥ sambandhinas tathā",
+      "summary_meaning": "Teachers, fathers, sons, grandfathers, uncles, fathers-in-law, grandsons, brothers-in-law, and other kinsmen—all these are to be regarded as one's own self.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "āchāryāḥ",
+              "english": "teachers"
+            },
+            {
+              "sanskrit": "pitaraḥ",
+              "english": "fathers"
+            },
+            {
+              "sanskrit": "putrāḥ",
+              "english": "sons"
+            },
+            {
+              "sanskrit": "tathā",
+              "english": "as well"
+            },
+            {
+              "sanskrit": "eva",
+              "english": "indeed"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "also"
+            },
+            {
+              "sanskrit": "pitāmahāḥ",
+              "english": "grandfathers"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "mātulāḥ",
+              "english": "maternal uncles"
+            },
+            {
+              "sanskrit": "śhvaśhurāḥ",
+              "english": "fathers-in-law"
+            },
+            {
+              "sanskrit": "pautrāḥ",
+              "english": "grandsons"
+            },
+            {
+              "sanskrit": "śhyālāḥ",
+              "english": "brothers-in-law"
+            },
+            {
+              "sanskrit": "sambandhinaḥ",
+              "english": "kinsmen"
+            },
+            {
+              "sanskrit": "tathā",
+              "english": "as well"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 35,
+      "roman": "etān na hantum ichchhāmi ghnato ’pi madhusūdana\napi trailokya-rājyasya hetoḥ kiṁ nu mahī-kṛite",
+      "summary_meaning": "I would not slay them, even if they might slay me, for the sovereignty of the three worlds—how much less for this earth, O Krsna?",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "etān",
+              "english": "these"
+            },
+            {
+              "sanskrit": "na",
+              "english": "not"
+            },
+            {
+              "sanskrit": "hantum",
+              "english": "to slay"
+            },
+            {
+              "sanskrit": "ichchhāmi",
+              "english": "I wish"
+            },
+            {
+              "sanskrit": "ghnataḥ",
+              "english": "killed"
+            },
+            {
+              "sanskrit": "api",
+              "english": "even though"
+            },
+            {
+              "sanskrit": "madhusūdana",
+              "english": "Shree Krishna, killer of the demon Madhu"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "api",
+              "english": "even though"
+            },
+            {
+              "sanskrit": "trai-lokya-rājyasya",
+              "english": "dominion over three worlds"
+            },
+            {
+              "sanskrit": "hetoḥ",
+              "english": "for the sake of"
+            },
+            {
+              "sanskrit": "kim nu",
+              "english": "what to speak of"
+            },
+            {
+              "sanskrit": "mahī-kṛite",
+              "english": "for the earth"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 36,
+      "roman": "nihatya dhārtarāṣhṭrān naḥ kā prītiḥ syāj janārdana\npāpam evāśhrayed asmān hatvaitān ātatāyinaḥ",
+      "summary_meaning": "If we were to kill the sons of Dhrtarastra, what joy would be ours, O Krsna? Sin alone would accrue to us if we killed these murderous felons.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "nihatya",
+              "english": "by killing"
+            },
+            {
+              "sanskrit": "dhārtarāṣhṭrān",
+              "english": "the sons of Dhritarashtra"
+            },
+            {
+              "sanskrit": "naḥ",
+              "english": "our"
+            },
+            {
+              "sanskrit": "kā",
+              "english": "what"
+            },
+            {
+              "sanskrit": "prītiḥ",
+              "english": "pleasure"
+            },
+            {
+              "sanskrit": "syāt",
+              "english": "will there be"
+            },
+            {
+              "sanskrit": "janārdana",
+              "english": "he who looks after the public, Shree Krishna"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "pāpam",
+              "english": "vices"
+            },
+            {
+              "sanskrit": "eva",
+              "english": "certainly"
+            },
+            {
+              "sanskrit": "āśhrayet",
+              "english": "must come upon"
+            },
+            {
+              "sanskrit": "asmān",
+              "english": "us"
+            },
+            {
+              "sanskrit": "hatvā",
+              "english": "by killing"
+            },
+            {
+              "sanskrit": "etān",
+              "english": "all these"
+            },
+            {
+              "sanskrit": "ātatāyinaḥ",
+              "english": "aggressors"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 37,
+      "roman": "tasmān nārhā vayaṁ hantuṁ dhārtarāṣhṭrān sa-bāndhavān \nsva-janaṁ hi kathaṁ hatvā sukhinaḥ syāma mādhava",
+      "summary_meaning": "Therefore, it is not befitting for us to slay our kin, the sons of Dhrtarastra. For if we kill our kinsmen, O Krsna, how can we be happy?",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "tasmāt",
+              "english": "hence"
+            },
+            {
+              "sanskrit": "na",
+              "english": "never"
+            },
+            {
+              "sanskrit": "arhāḥ",
+              "english": "behoove"
+            },
+            {
+              "sanskrit": "vayam",
+              "english": "we"
+            },
+            {
+              "sanskrit": "hantum",
+              "english": "to kill"
+            },
+            {
+              "sanskrit": "dhārtarāṣhṭrān",
+              "english": "the sons of Dhritarashtra"
+            },
+            {
+              "sanskrit": "sva-bāndhavān",
+              "english": "along with friends"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "sva-janam",
+              "english": "kinsmen"
+            },
+            {
+              "sanskrit": "hi",
+              "english": "certainly"
+            },
+            {
+              "sanskrit": "katham",
+              "english": "how"
+            },
+            {
+              "sanskrit": "hatvā",
+              "english": "by killing"
+            },
+            {
+              "sanskrit": "sukhinaḥ",
+              "english": "happy"
+            },
+            {
+              "sanskrit": "syāma",
+              "english": "will we become"
+            },
+            {
+              "sanskrit": "mādhava",
+              "english": "Shree Krishna, the husband of Yogmaya"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 38,
+      "roman": "yady apy ete na paśhyanti lobhopahata-chetasaḥ\nkula-kṣhaya-kṛitaṁ doṣhaṁ mitra-drohe cha pātakam",
+      "summary_meaning": "Though these people, whose minds are overpowered by greed, see no evil in the destruction of a clan and no sin in treachery to friends,",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "yadi api",
+              "english": "even though"
+            },
+            {
+              "sanskrit": "ete",
+              "english": "they"
+            },
+            {
+              "sanskrit": "na",
+              "english": "not"
+            },
+            {
+              "sanskrit": "paśhyanti",
+              "english": "see"
+            },
+            {
+              "sanskrit": "lobha",
+              "english": "greed"
+            },
+            {
+              "sanskrit": "upahata",
+              "english": "overpowered"
+            },
+            {
+              "sanskrit": "chetasaḥ",
+              "english": "thoughts"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "kula-kṣhaya-kṛitam",
+              "english": "in annihilating their relatives"
+            },
+            {
+              "sanskrit": "doṣham",
+              "english": "fault"
+            },
+            {
+              "sanskrit": "mitra-drohe",
+              "english": "to wreak treachery upon friends"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "pātakam",
+              "english": "sin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 39,
+      "roman": "kathaṁ na jñeyam asmābhiḥ pāpād asmān nivartitum\nkula-kṣhaya-kṛitaṁ doṣhaṁ prapaśhyadbhir janārdana",
+      "summary_meaning": "Why should we not learn to shun this crime—we who see the evil of ruining a clan, O Krishna?",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "katham",
+              "english": "why"
+            },
+            {
+              "sanskrit": "na",
+              "english": "not"
+            },
+            {
+              "sanskrit": "jñeyam",
+              "english": "should be known"
+            },
+            {
+              "sanskrit": "asmābhiḥ",
+              "english": "we"
+            },
+            {
+              "sanskrit": "pāpāt",
+              "english": "from sin"
+            },
+            {
+              "sanskrit": "asmāt",
+              "english": "these"
+            },
+            {
+              "sanskrit": "nivartitum",
+              "english": "to turn away"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "kula-kṣhaya",
+              "english": "killing the kindered"
+            },
+            {
+              "sanskrit": "kṛitam",
+              "english": "done"
+            },
+            {
+              "sanskrit": "doṣham",
+              "english": "crime"
+            },
+            {
+              "sanskrit": "prapaśhyadbhiḥ",
+              "english": "who can see"
+            },
+            {
+              "sanskrit": "janārdana",
+              "english": "he who looks after the public, Shree Krishna"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 40,
+      "roman": "kula-kṣhaye praṇaśhyanti kula-dharmāḥ sanātanāḥ\ndharme naṣhṭe kulaṁ kṛitsnam adharmo ’bhibhavaty uta",
+      "summary_meaning": "With the ruin of a clan, its ancient traditions perish, and when traditions perish, lawlessness overtakes the whole clan.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "kula-kṣhaye",
+              "english": "in the destruction of a dynasty"
+            },
+            {
+              "sanskrit": "praṇaśhyanti",
+              "english": "are vanquished"
+            },
+            {
+              "sanskrit": "kula-dharmāḥ",
+              "english": "family traditions"
+            },
+            {
+              "sanskrit": "sanātanāḥ",
+              "english": "eternal"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "dharme",
+              "english": "religion"
+            },
+            {
+              "sanskrit": "naṣhṭe",
+              "english": "is destroyed"
+            },
+            {
+              "sanskrit": "kulam",
+              "english": "family"
+            },
+            {
+              "sanskrit": "kṛitsnam",
+              "english": "the whole"
+            },
+            {
+              "sanskrit": "adharmaḥ",
+              "english": "irreligion"
+            },
+            {
+              "sanskrit": "abhibhavati",
+              "english": "overcome"
+            },
+            {
+              "sanskrit": "uta",
+              "english": "indeed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 41,
+      "roman": "adharmābhibhavāt kṛiṣhṇa praduṣhyanti kula-striyaḥ\nstrīṣhu duṣhṭāsu vārṣhṇeya jāyate varṇa-saṅkaraḥ",
+      "summary_meaning": "When lawlessness prevails, O Krsna, the women of the clan become corrupted; when women become corrupted, there arises an intermixing of classes.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "adharma",
+              "english": "irreligion"
+            },
+            {
+              "sanskrit": "abhibhavāt",
+              "english": "preponderance"
+            },
+            {
+              "sanskrit": "kṛiṣhṇa",
+              "english": "Shree Krishna"
+            },
+            {
+              "sanskrit": "praduṣhyanti",
+              "english": "become immoral"
+            },
+            {
+              "sanskrit": "kula-striyaḥ",
+              "english": "women of the family"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "strīṣhu",
+              "english": "of women"
+            },
+            {
+              "sanskrit": "duṣhṭāsu",
+              "english": "become immoral"
+            },
+            {
+              "sanskrit": "vārṣhṇeya",
+              "english": "descendant of Vrishni"
+            },
+            {
+              "sanskrit": "jāyate",
+              "english": "are born"
+            },
+            {
+              "sanskrit": "varṇa-saṅkaraḥ",
+              "english": "unwanted progeny"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 42,
+      "roman": "saṅkaro narakāyaiva kula-ghnānāṁ kulasya cha\npatanti pitaro hy eṣhāṁ lupta-piṇḍodaka-kriyāḥ",
+      "summary_meaning": "This mixing of classes leads to hell for the clan itself and its destroyers; for the spirits of their ancestors fall degraded, deprived of the ritual offerings of food and water.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "saṅkaraḥ",
+              "english": "unwanted children"
+            },
+            {
+              "sanskrit": "narakāya",
+              "english": "hellish"
+            },
+            {
+              "sanskrit": "eva",
+              "english": "indeed"
+            },
+            {
+              "sanskrit": "kula-ghnānām",
+              "english": "for those who destroy the family"
+            },
+            {
+              "sanskrit": "kulasya",
+              "english": "of the family"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "also"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "patanti",
+              "english": "fall"
+            },
+            {
+              "sanskrit": "pitaraḥ",
+              "english": "ancestors"
+            },
+            {
+              "sanskrit": "hi",
+              "english": "verily"
+            },
+            {
+              "sanskrit": "eṣhām",
+              "english": "their"
+            },
+            {
+              "sanskrit": "lupta",
+              "english": "deprived of"
+            },
+            {
+              "sanskrit": "piṇḍodaka-kriyāḥ",
+              "english": "performances of sacrificial offerings"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 43,
+      "roman": "doṣhair etaiḥ kula-ghnānāṁ varṇa-saṅkara-kārakaiḥ\nutsādyante jāti-dharmāḥ kula-dharmāśh cha śhāśhvatāḥ",
+      "summary_meaning": "By the sins of the clan-destroyers who bring about intermixing of classes, the ancient traditions of the clans and classes are destroyed.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "doṣhaiḥ",
+              "english": "through evil deeds"
+            },
+            {
+              "sanskrit": "etaiḥ",
+              "english": "these"
+            },
+            {
+              "sanskrit": "kula-ghnānām",
+              "english": "of those who destroy the family"
+            },
+            {
+              "sanskrit": "varṇa-saṅkara",
+              "english": "unwanted progeny"
+            },
+            {
+              "sanskrit": "kārakaiḥ",
+              "english": "causing"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "utsādyante",
+              "english": "are ruined"
+            },
+            {
+              "sanskrit": "jāti-dharmāḥ",
+              "english": "social and family welfare activities"
+            },
+            {
+              "sanskrit": "kula-dharmāḥ",
+              "english": "family traditions"
+            },
+            {
+              "sanskrit": "cha",
+              "english": "and"
+            },
+            {
+              "sanskrit": "śhāśhvatāḥ",
+              "english": "eternal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 44,
+      "roman": "utsanna-kula-dharmāṇāṁ manuṣhyāṇāṁ janārdana\nnarake ‘niyataṁ vāso bhavatītyanuśhuśhruma",
+      "summary_meaning": "For those whose clan laws are destroyed, dwelling in hell is ordained, O Krishna; thus, we have heard.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "utsanna",
+              "english": "destroyed"
+            },
+            {
+              "sanskrit": "kula-dharmāṇām",
+              "english": "whose family traditions"
+            },
+            {
+              "sanskrit": "manuṣhyāṇām",
+              "english": "of such human beings"
+            },
+            {
+              "sanskrit": "janārdana",
+              "english": "he who looks after the public, Shree Krishna"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "narake",
+              "english": "in hell"
+            },
+            {
+              "sanskrit": "aniyatam",
+              "english": "indefinite"
+            },
+            {
+              "sanskrit": "vāsaḥ",
+              "english": "dwell"
+            },
+            {
+              "sanskrit": "bhavati",
+              "english": "is"
+            },
+            {
+              "sanskrit": "iti",
+              "english": "thus"
+            },
+            {
+              "sanskrit": "anuśhuśhruma",
+              "english": "I have heard from the learned"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 45,
+      "roman": "aho bata mahat pāpaṁ kartuṁ vyavasitā vayam\nyad rājya-sukha-lobhena hantuṁ sva-janam udyatāḥ",
+      "summary_meaning": "Alas! We have resolved to commit a great sin, for we are ready to slay our kin out of desire for sovereignty and enjoyment.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "aho",
+              "english": "alas"
+            },
+            {
+              "sanskrit": "bata",
+              "english": "how"
+            },
+            {
+              "sanskrit": "mahat",
+              "english": "great"
+            },
+            {
+              "sanskrit": "pāpam",
+              "english": "sins"
+            },
+            {
+              "sanskrit": "kartum",
+              "english": "to perform"
+            },
+            {
+              "sanskrit": "vyavasitāḥ",
+              "english": "have decided"
+            },
+            {
+              "sanskrit": "vayam",
+              "english": "we"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "yat",
+              "english": "because"
+            },
+            {
+              "sanskrit": "rājya-sukha-lobhena",
+              "english": "driven by the desire for kingly pleasure"
+            },
+            {
+              "sanskrit": "hantum",
+              "english": "to kill"
+            },
+            {
+              "sanskrit": "sva-janam",
+              "english": "kinsmen"
+            },
+            {
+              "sanskrit": "udyatāḥ",
+              "english": "intending"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 46,
+      "roman": "yadi mām apratīkāram aśhastraṁ śhastra-pāṇayaḥ\ndhārtarāṣhṭrā raṇe hanyus tan me kṣhemataraṁ bhavet",
+      "summary_meaning": "If the well-armed sons of Dhrtarastra should slay me in battle, unresisting and unarmed, that would be better for me.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "yadi",
+              "english": "if"
+            },
+            {
+              "sanskrit": "mām",
+              "english": "me"
+            },
+            {
+              "sanskrit": "apratīkāram",
+              "english": "unresisting"
+            },
+            {
+              "sanskrit": "aśhastram",
+              "english": "unarmed"
+            },
+            {
+              "sanskrit": "śhastra-pāṇayaḥ",
+              "english": "those with weapons in hand"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "dhārtarāṣhṭrāḥ",
+              "english": "the sons of Dhritarashtra"
+            },
+            {
+              "sanskrit": "raṇe",
+              "english": "on the battlefield"
+            },
+            {
+              "sanskrit": "hanyuḥ",
+              "english": "shall kill"
+            },
+            {
+              "sanskrit": "tat",
+              "english": "that"
+            },
+            {
+              "sanskrit": "me",
+              "english": "to me"
+            },
+            {
+              "sanskrit": "kṣhema-taram",
+              "english": "better"
+            },
+            {
+              "sanskrit": "bhavet",
+              "english": "would be"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 47,
+      "roman": "sañjaya uvācha\nevam uktvārjunaḥ saṅkhye rathopastha upāviśhat\nvisṛijya sa-śharaṁ chāpaṁ śhoka-saṁvigna-mānasaḥ",
+      "summary_meaning": "Sanjaya said: Having spoken thus on the battlefield, Arjuna threw aside his bow and arrows and sat down on the chariot seat, his heart overwhelmed with grief.",
+      "lines": [
+        {
+          "words": [
+            {
+              "sanskrit": "sañjayaḥ uvācha",
+              "english": "Sanjay said"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "evam uktvā",
+              "english": "speaking thus"
+            },
+            {
+              "sanskrit": "arjunaḥ",
+              "english": "Arjun"
+            },
+            {
+              "sanskrit": "saṅkhye",
+              "english": "in the battlefield"
+            },
+            {
+              "sanskrit": "ratha upasthe",
+              "english": "on the chariot"
+            },
+            {
+              "sanskrit": "upāviśhat",
+              "english": "sat"
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "sanskrit": "visṛijya",
+              "english": "casting aside"
+            },
+            {
+              "sanskrit": "sa-śharam",
+              "english": "along with arrows"
+            },
+            {
+              "sanskrit": "chāpam",
+              "english": "the bow"
+            },
+            {
+              "sanskrit": "śhoka",
+              "english": "with grief"
+            },
+            {
+              "sanskrit": "saṁvigna",
+              "english": "distressed"
+            },
+            {
+              "sanskrit": "mānasaḥ",
+              "english": "mind"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

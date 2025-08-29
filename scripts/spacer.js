@@ -53,28 +53,38 @@ function formatLine(wordPairs) {
  * @param {Object} data - The parsed JSON data, e.g., { verses: [...] }.
  * @returns {string} - The generated HTML string.
  */
-function generateHtml(data) {
+function generateHtml(data, options=["header", "roman", "lines", "summary_meaning"]) {
     let output = [];
     data.verses.forEach(verse => {
         let verseHtml = [];
         verseHtml.push(`<div style="${DIV_STYLE}">`);
         
-        let verseHeader = `Verse ${verse.verseNumber}`;
-        if (verse.repeat) {
-            verseHeader += ` (${verse.repeat} times)`;
+        if (options.includes("header")) {
+            let verseHeader = `Verse ${verse.verseNumber}`;
+            if (verse.repeat) {
+                verseHeader += ` (${verse.repeat} times)`;
+            }
+            verseHtml.push(verseHeader);
         }
-        verseHtml.push(verseHeader);
 
-        if (verse?.roman) { verseHtml.push(`<p><pre>${verse.roman}</pre></p>`)}
+        if (options.includes("roman")) {
+            if (verse?.roman) { verseHtml.push(`<p><pre>${verse.roman}</pre></p>`)}
+        }
 
         // Process each line within the verse
-        verse.lines.forEach(line => {
-            const { sanskritLine, englishLine } = formatLine(line.words);
-            verseHtml.push(`<pre style="${SANSKRIT_PRE_STYLE}">${sanskritLine}</pre>`);
-            verseHtml.push(`<pre style="${ENGLISH_PRE_STYLE}">${englishLine}</pre>`);
-        });
+        if (options.includes("lines")) {
+            verse.lines.forEach(line => {
+                const { sanskritLine, englishLine } = formatLine(line.words);
+                verseHtml.push(`<pre style="${SANSKRIT_PRE_STYLE}">${sanskritLine}</pre>`);
+                verseHtml.push(`<pre style="${ENGLISH_PRE_STYLE}">${englishLine}</pre>`);
+            });
 
-        if (verse?.summary_meaning) { verseHtml.push(`<p><pre>\n---\n${verse.summary_meaning}</pre></p>`)}
+            verseHtml.push("<pre>\n---\n</pre>")
+        }
+
+        if (options.includes("summary_meaning")) {
+            if (verse?.summary_meaning) { verseHtml.push(`<p><pre>${verse.summary_meaning}</pre></p>`)}
+        }
 
         verseHtml.push(`</div>`);
         output.push(verseHtml.join('\n'));

@@ -11,7 +11,14 @@ templateEngineOverride: njk
       <td width="50%" valign="top" align="left">
 <b>Introduction</b>
 <p>
-The Bhagvad Gita english transalation by Swami Adidevananda
+The Bhagvad Gita english transalation by Swami Adidevananda.
+</p>
+<ul>
+  <li>Roman, word-for-word and English summary <a href="./chap01/">Chap 01</a></li>
+  <li>English summmary <a href="./chap01/en">Chap 01</a></li>
+  <li>Word for Word meaning <a href="./chap01/ww">Chap 01</a></li>
+</ul>
+
       </td>
       <td width="50%" valign="top" style="padding-left:15px">
         <a href="./chap01/">01</a>&nbsp;
